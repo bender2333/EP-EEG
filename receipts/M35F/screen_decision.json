@@ -1,0 +1,46 @@
+{
+  "line": 0.7604166666666666,
+  "promote": [
+    "m35f_full22_mubeta_riemann_u500"
+  ],
+  "arms": {
+    "m35f_full22_mubeta_riemann_u500": {
+      "ready": true,
+      "mean": 0.7604166666666666,
+      "promote": true,
+      "details": [
+        {
+          "subject": 1,
+          "acc": 0.78125
+        },
+        {
+          "subject": 3,
+          "acc": 0.78125
+        },
+        {
+          "subject": 8,
+          "acc": 0.71875
+        }
+      ]
+    },
+    "m35f_motor13_4band_riemann_u500": {
+      "ready": true,
+      "mean": 0.7291666666666666,
+      "promote": false,
+      "details": [
+        {
+          "subject": 1,
+          "acc": 0.7395833333333334
+        },
+        {
+          "subject": 3,
+          "acc": 0.75
+        },
+        {
+          "subject": 8,
+          "acc": 0.6979166666666666
+        }
+      ]
+    }
+  }
+}

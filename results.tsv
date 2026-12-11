@@ -821,3 +821,33 @@ b77746dd85d60be120a98788b3de552df288cd9f	M32E	m32e_laplacian_7band_causal_ema_u1
 b77746dd85d60be120a98788b3de552df288cd9f	M32E	m32e_laplacian_7band_causal_ema_u1500	0.722222	0.791667	1.0000	2	57.0	discard	A07 U=1500 confirm
 b77746dd85d60be120a98788b3de552df288cd9f	M32E	m32e_laplacian_7band_causal_ema_u1500	0.750000	0.812500	1.0000	2	56.6	discard	A08 U=1500 confirm
 b77746dd85d60be120a98788b3de552df288cd9f	M32E	m32e_laplacian_7band_causal_ema_u1500	0.500000	0.625000	1.0000	2	56.8	discard	A09 U=1500 confirm
+1a572d5257a93417b97662e60ea94d76eb845b1f	M35F	m35f_full22_mubeta_riemann_u500	0.708333	0.781250	1.0000	0	62.1	discard	A01 U=500 screen; screen tied the line, nine-subject vs dual p=0.0390625, not crowned
+1a572d5257a93417b97662e60ea94d76eb845b1f	M35F	m35f_full22_mubeta_riemann_u500	0.708333	0.781250	1.0000	0	60.5	discard	A03 U=500 screen; screen tied the line, nine-subject vs dual p=0.0390625, not crowned
+1a572d5257a93417b97662e60ea94d76eb845b1f	M35F	m35f_full22_mubeta_riemann_u500	0.625000	0.718750	1.0000	0	60.4	discard	A08 U=500 screen; screen tied the line, nine-subject vs dual p=0.0390625, not crowned
+1a572d5257a93417b97662e60ea94d76eb845b1f	M35F	m35f_motor13_4band_riemann_u500	0.652778	0.739583	1.0000	0	44.5	discard	A01 U=500 screen; 13-channel mean below 0.7604166666666666
+1a572d5257a93417b97662e60ea94d76eb845b1f	M35F	m35f_motor13_4band_riemann_u500	0.666667	0.750000	1.0000	0	46.0	discard	A03 U=500 screen; 13-channel mean below 0.7604166666666666
+1a572d5257a93417b97662e60ea94d76eb845b1f	M35F	m35f_motor13_4band_riemann_u500	0.597222	0.697917	1.0000	0	45.7	discard	A08 U=500 screen; 13-channel mean below 0.7604166666666666
+1a572d5257a93417b97662e60ea94d76eb845b1f	M35F	m35f_full22_mubeta_riemann_u500	0.652778	0.739583	1.0000	1	61.2	discard	A01 U=500 confirm; screen tied the line, nine-subject vs dual p=0.0390625, not crowned
+1a572d5257a93417b97662e60ea94d76eb845b1f	M35F	m35f_full22_mubeta_riemann_u500	0.652778	0.739583	1.0000	2	60.9	discard	A01 U=500 confirm; screen tied the line, nine-subject vs dual p=0.0390625, not crowned
+1a572d5257a93417b97662e60ea94d76eb845b1f	M35F	m35f_full22_mubeta_riemann_u500	0.250000	0.437500	1.0000	0	60.7	discard	A02 U=500 confirm; screen tied the line, nine-subject vs dual p=0.0390625, not crowned
+1a572d5257a93417b97662e60ea94d76eb845b1f	M35F	m35f_full22_mubeta_riemann_u500	0.236111	0.427083	1.0000	1	61.1	discard	A02 U=500 confirm; screen tied the line, nine-subject vs dual p=0.0390625, not crowned
+1a572d5257a93417b97662e60ea94d76eb845b1f	M35F	m35f_full22_mubeta_riemann_u500	0.222222	0.416667	1.0000	2	61.6	discard	A02 U=500 confirm; screen tied the line, nine-subject vs dual p=0.0390625, not crowned
+1a572d5257a93417b97662e60ea94d76eb845b1f	M35F	m35f_full22_mubeta_riemann_u500	0.736111	0.802083	1.0000	1	61.2	discard	A03 U=500 confirm; screen tied the line, nine-subject vs dual p=0.0390625, not crowned
+1a572d5257a93417b97662e60ea94d76eb845b1f	M35F	m35f_full22_mubeta_riemann_u500	0.750000	0.812500	1.0000	2	61.5	discard	A03 U=500 confirm; screen tied the line, nine-subject vs dual p=0.0390625, not crowned
+1a572d5257a93417b97662e60ea94d76eb845b1f	M35F	m35f_full22_mubeta_riemann_u500	0.236111	0.427083	1.0000	0	60.9	discard	A04 U=500 confirm; screen tied the line, nine-subject vs dual p=0.0390625, not crowned
+1a572d5257a93417b97662e60ea94d76eb845b1f	M35F	m35f_full22_mubeta_riemann_u500	0.277778	0.458333	1.0000	1	61.5	discard	A04 U=500 confirm; screen tied the line, nine-subject vs dual p=0.0390625, not crowned
+1a572d5257a93417b97662e60ea94d76eb845b1f	M35F	m35f_full22_mubeta_riemann_u500	0.194444	0.395833	1.0000	2	61.6	discard	A04 U=500 confirm; screen tied the line, nine-subject vs dual p=0.0390625, not crowned
+1a572d5257a93417b97662e60ea94d76eb845b1f	M35F	m35f_full22_mubeta_riemann_u500	0.097222	0.322917	1.0000	0	60.9	discard	A05 U=500 confirm; screen tied the line, nine-subject vs dual p=0.0390625, not crowned
+1a572d5257a93417b97662e60ea94d76eb845b1f	M35F	m35f_full22_mubeta_riemann_u500	0.097222	0.322917	1.0000	1	61.0	discard	A05 U=500 confirm; screen tied the line, nine-subject vs dual p=0.0390625, not crowned
+1a572d5257a93417b97662e60ea94d76eb845b1f	M35F	m35f_full22_mubeta_riemann_u500	0.180556	0.385417	1.0000	2	61.8	discard	A05 U=500 confirm; screen tied the line, nine-subject vs dual p=0.0390625, not crowned
+1a572d5257a93417b97662e60ea94d76eb845b1f	M35F	m35f_full22_mubeta_riemann_u500	0.208333	0.406250	1.0000	0	60.9	discard	A06 U=500 confirm; screen tied the line, nine-subject vs dual p=0.0390625, not crowned
+1a572d5257a93417b97662e60ea94d76eb845b1f	M35F	m35f_full22_mubeta_riemann_u500	0.194444	0.395833	1.0000	1	61.2	discard	A06 U=500 confirm; screen tied the line, nine-subject vs dual p=0.0390625, not crowned
+1a572d5257a93417b97662e60ea94d76eb845b1f	M35F	m35f_full22_mubeta_riemann_u500	0.208333	0.406250	1.0000	2	62.5	discard	A06 U=500 confirm; screen tied the line, nine-subject vs dual p=0.0390625, not crowned
+1a572d5257a93417b97662e60ea94d76eb845b1f	M35F	m35f_full22_mubeta_riemann_u500	0.708333	0.781250	1.0000	0	61.9	discard	A07 U=500 confirm; screen tied the line, nine-subject vs dual p=0.0390625, not crowned
+1a572d5257a93417b97662e60ea94d76eb845b1f	M35F	m35f_full22_mubeta_riemann_u500	0.708333	0.781250	1.0000	1	61.8	discard	A07 U=500 confirm; screen tied the line, nine-subject vs dual p=0.0390625, not crowned
+1a572d5257a93417b97662e60ea94d76eb845b1f	M35F	m35f_full22_mubeta_riemann_u500	0.666667	0.750000	1.0000	2	61.5	discard	A07 U=500 confirm; screen tied the line, nine-subject vs dual p=0.0390625, not crowned
+1a572d5257a93417b97662e60ea94d76eb845b1f	M35F	m35f_full22_mubeta_riemann_u500	0.666667	0.750000	1.0000	1	61.6	discard	A08 U=500 confirm; screen tied the line, nine-subject vs dual p=0.0390625, not crowned
+1a572d5257a93417b97662e60ea94d76eb845b1f	M35F	m35f_full22_mubeta_riemann_u500	0.736111	0.802083	1.0000	2	62.3	discard	A08 U=500 confirm; screen tied the line, nine-subject vs dual p=0.0390625, not crowned
+1a572d5257a93417b97662e60ea94d76eb845b1f	M35F	m35f_full22_mubeta_riemann_u500	0.541667	0.656250	1.0000	0	61.4	discard	A09 U=500 confirm; screen tied the line, nine-subject vs dual p=0.0390625, not crowned
+1a572d5257a93417b97662e60ea94d76eb845b1f	M35F	m35f_full22_mubeta_riemann_u500	0.583333	0.687500	1.0000	1	61.2	discard	A09 U=500 confirm; screen tied the line, nine-subject vs dual p=0.0390625, not crowned
+1a572d5257a93417b97662e60ea94d76eb845b1f	M35F	m35f_full22_mubeta_riemann_u500	0.541667	0.656250	1.0000	2	61.7	discard	A09 U=500 confirm; screen tied the line, nine-subject vs dual p=0.0390625, not crowned
