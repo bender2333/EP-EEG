@@ -1,0 +1,96 @@
+{
+  "baseline": 0.6736111111111112,
+  "line": 0.6886111111111112,
+  "promote": [
+    "m27e_8band_car_logpower_u1500",
+    "m27e_8band_train_csp_logpower_u1500"
+  ],
+  "arms": {
+    "m27e_8band_car_logpower_u1500": {
+      "ready": true,
+      "mean": 0.6979166666666666,
+      "acc": [
+        0.6770833333333334,
+        0.625,
+        0.7916666666666666
+      ],
+      "margin": 0.02430555555555547,
+      "promote": true,
+      "details": [
+        {
+          "subject": 1,
+          "acc": 0.6770833333333334,
+          "kappa": 0.5694444444444444,
+          "source_lda": 0.7083333333333334,
+          "small_lda": 0.7083333333333334,
+          "big_lda": 0.6875,
+          "certified": true,
+          "symmetry_gap": 0.0
+        },
+        {
+          "subject": 3,
+          "acc": 0.625,
+          "kappa": 0.5,
+          "source_lda": 0.6979166666666666,
+          "small_lda": 0.65625,
+          "big_lda": 0.6458333333333334,
+          "certified": true,
+          "symmetry_gap": 0.0
+        },
+        {
+          "subject": 8,
+          "acc": 0.7916666666666666,
+          "kappa": 0.7222222222222222,
+          "source_lda": 0.75,
+          "small_lda": 0.78125,
+          "big_lda": 0.78125,
+          "certified": true,
+          "symmetry_gap": 0.0
+        }
+      ]
+    },
+    "m27e_8band_train_csp_logpower_u1500": {
+      "ready": true,
+      "mean": 0.7326388888888888,
+      "acc": [
+        0.7395833333333334,
+        0.7604166666666666,
+        0.6979166666666666
+      ],
+      "margin": 0.05902777777777768,
+      "promote": true,
+      "details": [
+        {
+          "subject": 1,
+          "acc": 0.7395833333333334,
+          "kappa": 0.6527777777777778,
+          "source_lda": 0.7604166666666666,
+          "small_lda": 0.71875,
+          "big_lda": 0.7291666666666666,
+          "certified": true,
+          "symmetry_gap": 0.0
+        },
+        {
+          "subject": 3,
+          "acc": 0.7604166666666666,
+          "kappa": 0.6805555555555556,
+          "source_lda": 0.71875,
+          "small_lda": 0.75,
+          "big_lda": 0.7604166666666666,
+          "certified": true,
+          "symmetry_gap": 0.0
+        },
+        {
+          "subject": 8,
+          "acc": 0.6979166666666666,
+          "kappa": 0.5972222222222222,
+          "source_lda": 0.7083333333333334,
+          "small_lda": 0.6979166666666666,
+          "big_lda": 0.6979166666666666,
+          "certified": true,
+          "symmetry_gap": 0.0
+        }
+      ]
+    }
+  }
+}
