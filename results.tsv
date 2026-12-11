@@ -587,3 +587,9 @@ db250dfeb37f190e64072189dfbbd591b4f35be3	M24E	bsl_carry_fresh_half_diff_out	0.45
 23eaa9728b964ef9e68e522099b19fc7f51e5c41	M25E	bsl_carry_hetero_timescales	0.277778	0.458333	1.0000	0	9.6	discard	A01 U=500 screen
 23eaa9728b964ef9e68e522099b19fc7f51e5c41	M25E	bsl_carry_hetero_timescales	0.375000	0.531250	1.0000	0	9.7	discard	A03 U=500 screen
 23eaa9728b964ef9e68e522099b19fc7f51e5c41	M25E	bsl_carry_hetero_timescales	0.472222	0.604167	1.0000	0	9.5	discard	A08 U=500 screen
+7ee7eb5f8e86e682b146652be59eb904e08e357b	M26E	bsl_carry_fresh_tau8	0.291667	0.468750	1.0000	0	9.2	screen	A01 U=500 screen
+7ee7eb5f8e86e682b146652be59eb904e08e357b	M26E	bsl_carry_fresh_tau8	0.388889	0.541667	1.0000	0	9.4	screen	A03 U=500 screen
+7ee7eb5f8e86e682b146652be59eb904e08e357b	M26E	bsl_carry_fresh_tau8	0.458333	0.593750	1.0000	0	9.9	screen	A08 U=500 screen
+7ee7eb5f8e86e682b146652be59eb904e08e357b	M26E	bsl_carry_logpower_mubeta	0.402778	0.552083	1.0000	0	10.8	screen	A01 U=500 screen
+7ee7eb5f8e86e682b146652be59eb904e08e357b	M26E	bsl_carry_logpower_mubeta	0.527778	0.645833	1.0000	0	10.7	screen	A03 U=500 screen
+7ee7eb5f8e86e682b146652be59eb904e08e357b	M26E	bsl_carry_logpower_mubeta	0.583333	0.687500	1.0000	0	10.7	screen	A08 U=500 screen
