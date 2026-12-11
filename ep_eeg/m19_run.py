@@ -181,7 +181,7 @@ def isolate_one(mode, subject, seed, U):
     h = C.build_head(Ztr.shape[1], seed=21000 + subject)
     info = C.train_head(h, Ztr, ytr, U=800, seed=0)
     head_act, head_ok = C.head_activity(h, Zte)
-    head = decision_stats(yte, head_act.argmax(1), ok_te)
+    head = decision_stats(yte, head_act.argmax(1), np.asarray(head_ok).reshape(-1, 1))
     head["train_acc"] = info["train_acc"]
     head["updates"] = info["updates"]
     head["head_settle_rate"] = float(np.mean(head_ok))
