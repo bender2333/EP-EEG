@@ -439,3 +439,10 @@ b1d6a8a	M11	Cep_lost_restart3	NA	NA	NA	1	NA	crash	third container restart ~01:14
 449e441	M12-S1	T2_shuffled_s1_fix	NA	NA	1.0000	1	1679	done	S1 fix T2 shuffled seed 1 U=19200 eta=0.5 (verdicts only in m12_verify --stage S1)
 449e441	M12-S1	T2_shuffled_s2_fix	NA	NA	1.0000	1	1687	done	S1 fix T2 shuffled seed 2 U=19200 eta=0.5 (verdicts only in m12_verify --stage S1)
 449e441	M12-S1	G1_after_fix	NA	NA	1.0000	3	3466	fail	G1 after fix (final) = fail: T1 fail ((ii) min 0.885/0.872; (i) 0.929/0.992 pass; (iii) -0.325/0.079 pass), T2 fail (kappa ratio min 0.748 at s2; s0 0.944, s1 0.946; m min 0.999 pass; validity pass); selected T2 g13 (beta 0.01 eta 0.5 nz 0 N2), T1 H8 g38 (0.1/0.05/0.999/N1), T1 H32 g19 (0.04/0.02/0.999/N2); T3 first-round pass; stop after G1, no S2
+75d7569	M19C	C_U500	0.2731	0.4549	1.0000	1	451	discard	same-U control on A01/A03/A08; reproduces the M14 grid; not a promotion candidate
+75d7569	M19C	log_U500	0.1528	0.3646	1.0000	1	472	discard	log-softplus pool, pool LDA identical to C, argmax lower
+75d7569	M19C	log_rms_U500	0.2130	0.4097	1.0000	1	1059	discard	log pool with rms_mom; W moves, three-subject mean below C
+75d7569	M19C	mubeta_U500	0.3056	0.4792	1.0000	1	828	discard	two-band square pools; argmax +0.024, short of +0.03, pool LDA down
+75d7569	M19C	mubeta_log_U500	0.2454	0.4340	1.0000	1	873	discard	two-band log pools; pool LDA identical to mubeta
+75d7569	M19C	mubeta_rms_U500	0.2778	0.4583	1.0000	1	2099	discard	two-band rms_mom; W moves, mean stays at C
+75d7569	M19C	fbank_U500	0.0000	0.2500	1.0000	1	405	crash	eight-band graph stopped at step 20; median step 2.87-2.99 s
