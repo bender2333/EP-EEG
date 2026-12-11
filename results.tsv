@@ -575,3 +575,9 @@ b63c29dbafa22e4b8f7e3e19ddd3ce2ffc02a83e	M22E	bsl_carry_fresh_soft_big	0.361111	
 8883f46af49842c25a419b7874b077291ca65f04	M23E	bsl_carry_fresh_half_u1500	0.097222	0.322917	1.0000	2	20.8	keep	A07 U=1500 confirm
 8883f46af49842c25a419b7874b077291ca65f04	M23E	bsl_carry_fresh_half_u1500	0.458333	0.593750	1.0000	2	20.7	keep	A08 U=1500 confirm
 8883f46af49842c25a419b7874b077291ca65f04	M23E	bsl_carry_fresh_half_u1500	0.430556	0.572917	1.0000	2	21.4	keep	A09 U=1500 confirm
+db250dfeb37f190e64072189dfbbd591b4f35be3	M24E	bsl_carry_fresh_half_u1500_cosine	0.472222	0.604167	1.0000	0	20.8	discard	A01 U=1500 screen
+db250dfeb37f190e64072189dfbbd591b4f35be3	M24E	bsl_carry_fresh_half_u1500_cosine	0.361111	0.520833	1.0000	0	21.0	discard	A03 U=1500 screen
+db250dfeb37f190e64072189dfbbd591b4f35be3	M24E	bsl_carry_fresh_half_u1500_cosine	0.388889	0.541667	1.0000	0	21.4	discard	A08 U=1500 screen
+db250dfeb37f190e64072189dfbbd591b4f35be3	M24E	bsl_carry_fresh_half_diff_out	0.291667	0.468750	1.0000	0	8.9	discard	A01 U=500 screen
+db250dfeb37f190e64072189dfbbd591b4f35be3	M24E	bsl_carry_fresh_half_diff_out	0.347222	0.510417	1.0000	0	9.3	discard	A03 U=500 screen
+db250dfeb37f190e64072189dfbbd591b4f35be3	M24E	bsl_carry_fresh_half_diff_out	0.458333	0.593750	1.0000	0	9.4	discard	A08 U=500 screen
