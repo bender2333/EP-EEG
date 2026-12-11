@@ -704,3 +704,10 @@ c7495ecb0c0f28fd03b5c03464064eb946116723	M27E	bsl_carry_logpower_4band_u500	0.59
 285f3edea76edab5b00351825c2d181b5d5c7f67	M28E	bsl_carry_logpower_6band_fb_u1500	0.416667	0.562500	1.0000	2	47.4	discard	A07 U=1500 confirm
 285f3edea76edab5b00351825c2d181b5d5c7f67	M28E	bsl_carry_logpower_6band_fb_u1500	0.694444	0.770833	1.0000	2	47.3	discard	A08 U=1500 confirm
 285f3edea76edab5b00351825c2d181b5d5c7f67	M28E	bsl_carry_logpower_6band_fb_u1500	0.597222	0.697917	1.0000	2	47.2	discard	A09 U=1500 confirm
+26da0afc9e1a21a76aa6d561f700b6fa8921f43a	M31F	m31f_per_lake_divnorm_m27e_u1500	0.472222	0.604167	1.0000	0	22.6	discard	A07 U=1500 diag margin=0.0058952 mass=0.899999 gap=0.0 promote=False
+26da0afc9e1a21a76aa6d561f700b6fa8921f43a	M31F	m31f_per_band_divnorm_m28e_u1500	0.486111	0.614583	1.0000	0	32.6	discard	A01 U=1500 screen margin=0.00787041 mass=0.899999 gap=0.0 promote=False
+26da0afc9e1a21a76aa6d561f700b6fa8921f43a	M31F	m31f_per_band_divnorm_m28e_u1500	0.569444	0.677083	1.0000	0	31.2	discard	A03 U=1500 screen margin=0.00951093 mass=0.896685 gap=0.0 promote=False
+26da0afc9e1a21a76aa6d561f700b6fa8921f43a	M31F	m31f_per_band_divnorm_m28e_u1500	0.652778	0.739583	1.0000	0	31.8	discard	A08 U=1500 screen margin=0.0108134 mass=0.899354 gap=0.0 promote=False
+26da0afc9e1a21a76aa6d561f700b6fa8921f43a	M31F	m31f_per_lake_divnorm_m27e_u1500	0.555556	0.666667	1.0000	0	22.6	discard	A01 U=1500 screen margin=0.0049612 mass=0.899999 gap=0.0 promote=False
+26da0afc9e1a21a76aa6d561f700b6fa8921f43a	M31F	m31f_per_lake_divnorm_m27e_u1500	0.555556	0.666667	1.0000	0	22.8	discard	A03 U=1500 screen margin=0.00979095 mass=0.891979 gap=0.0 promote=False
+26da0afc9e1a21a76aa6d561f700b6fa8921f43a	M31F	m31f_per_lake_divnorm_m27e_u1500	0.611111	0.708333	1.0000	0	22.8	discard	A08 U=1500 screen margin=0.0100687 mass=0.898362 gap=0.0 promote=False

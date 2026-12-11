@@ -1,0 +1,45 @@
+{
+  "promote": [],
+  "arms": {
+    "m31f_per_lake_divnorm_m27e_u1500": {
+      "ready": true,
+      "mean": 0.6805555555555555,
+      "line": 0.6886111111111112,
+      "promote": false,
+      "details": [
+        {
+          "subject": 1,
+          "acc": 0.6666666666666666
+        },
+        {
+          "subject": 3,
+          "acc": 0.6666666666666666
+        },
+        {
+          "subject": 8,
+          "acc": 0.7083333333333334
+        }
+      ]
+    },
+    "m31f_per_band_divnorm_m28e_u1500": {
+      "ready": true,
+      "mean": 0.6770833333333334,
+      "line": 0.716388888888889,
+      "promote": false,
+      "details": [
+        {
+          "subject": 1,
+          "acc": 0.6145833333333334
+        },
+        {
+          "subject": 3,
+          "acc": 0.6770833333333334
+        },
+        {
+          "subject": 8,
+          "acc": 0.7395833333333334
+        }
+      ]
+    }
+  }
+}
