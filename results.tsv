@@ -439,3 +439,12 @@ b1d6a8a	M11	Cep_lost_restart3	NA	NA	NA	1	NA	crash	third container restart ~01:14
 449e441	M12-S1	T2_shuffled_s1_fix	NA	NA	1.0000	1	1679	done	S1 fix T2 shuffled seed 1 U=19200 eta=0.5 (verdicts only in m12_verify --stage S1)
 449e441	M12-S1	T2_shuffled_s2_fix	NA	NA	1.0000	1	1687	done	S1 fix T2 shuffled seed 2 U=19200 eta=0.5 (verdicts only in m12_verify --stage S1)
 449e441	M12-S1	G1_after_fix	NA	NA	1.0000	3	3466	fail	G1 after fix (final) = fail: T1 fail ((ii) min 0.885/0.872; (i) 0.929/0.992 pass; (iii) -0.325/0.079 pass), T2 fail (kappa ratio min 0.748 at s2; s0 0.944, s1 0.946; m min 0.999 pass; validity pass); selected T2 g13 (beta 0.01 eta 0.5 nz 0 N2), T1 H8 g38 (0.1/0.05/0.999/N1), T1 H32 g19 (0.04/0.02/0.999/N2); T3 first-round pass; stop after G1, no S2
+9928164	M19B	C_U500_screen	0.27314814814814814	0.45486111111111116	1.0000	1	463	keep	control A01/A03/A08; accuracies match the M14 grid at u=500
+9928164	M19B	skip_rms_U500_screen	0.0	0.25	1.0000	1	1015	discard	argmax 0.25 on A01/A03/A08; one-class predictions
+9928164	M19B	nolake_rms_U500_screen	0.0	0.25	1.0000	1	903	discard	argmax 0.25; CSP energy mean 0.011364006282144736
+9928164	M19B	strong_skip_U500_screen	0.5370370370370371	0.6527777777777777	1.0000	1	445	keep	passes +0.03 vs same-U C; joint claim holds
+9928164	M19B	nolake_strong_U500_screen	0.5416666666666666	0.65625	1.0000	1	404	keep	passes +0.03 vs same-U C; joint claim holds
+9928164	M19B	C_U500_9	0.12037037037037036	0.3402777777777778	1.0000	1	1359	keep	nine-subject control; matches the M14 u=500 curve
+9928164	M19B	strong_skip_U500_9	0.3256172839506173	0.4942129629629629	1.0000	1	1363	keep	9/9 vs C, diff 0.15393518518518512, p=0.00390625
+9928164	M19B	nolake_strong_U500_9	0.32098765432098764	0.49074074074074076	1.0000	1	1193	keep	9/9 vs C, diff 0.15046296296296297, p=0.00390625; no extra seeds
+9928164	M19B	strong_skip_U500_3seed	0.3081275720164609	0.4810956790123456	1.0000	3	4693	keep	subject means over seeds 0-2; 9/9 vs C, diff 0.1539351851851852, p=0.00390625

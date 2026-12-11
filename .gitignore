@@ -1,6 +1,7 @@
 /runs/
 cache/
 .venv/
+mne_data/
 __pycache__/
 *.pyc
 holdout_receipts/locks/
