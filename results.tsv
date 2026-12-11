@@ -485,3 +485,9 @@ e39f95a	M21D	spatial_band_hybrid_private_A08_s0	0.2639	0.4479	1.0000	1	51	discar
 e39f95a	M21D	spatial_hier_private_A01_s0	0.2778	0.4583	1.0000	1	7	discard	M21D spatial_hier_private A01 s0 U=500 refused=0 cert=1 not promoted
 e39f95a	M21D	spatial_hier_private_A03_s0	0.3194	0.4896	1.0000	1	7	discard	M21D spatial_hier_private A03 s0 U=500 refused=0 cert=1 not promoted
 e39f95a	M21D	spatial_hier_private_A08_s0	0.4167	0.5625	1.0000	1	7	discard	M21D spatial_hier_private A08 s0 U=500 refused=0 cert=1 not promoted
+afd2dfa	M22D	band_hier_wide_uncapped_A01_s0	0.1806	0.3854	1.0000	1	64	crash	M22D band_hier_wide_uncapped A01 s0 U=500 updates=20 refused=0 rms=1.0
+afd2dfa	M22D	band_hier_wide_uncapped_A03_s0	0.0000	0.2500	1.0000	1	65	crash	M22D band_hier_wide_uncapped A03 s0 U=500 updates=20 refused=0 rms=1.0
+afd2dfa	M22D	band_hier_wide_uncapped_A08_s0	0.1944	0.3958	1.0000	1	63	crash	M22D band_hier_wide_uncapped A08 s0 U=500 updates=20 refused=0 rms=1.0
+afd2dfa	M22D	spatial_hier_wta_outlets_A01_s0	0.2778	0.4583	1.0000	1	7	discard	M22D spatial_hier_wta_outlets A01 s0 U=500 updates=500 refused=0 rms=1.0
+afd2dfa	M22D	spatial_hier_wta_outlets_A03_s0	0.2917	0.4688	1.0000	1	7	discard	M22D spatial_hier_wta_outlets A03 s0 U=500 updates=500 refused=0 rms=1.0
+afd2dfa	M22D	spatial_hier_wta_outlets_A08_s0	0.4444	0.5833	1.0000	1	7	discard	M22D spatial_hier_wta_outlets A08 s0 U=500 updates=500 refused=0 rms=1.0
