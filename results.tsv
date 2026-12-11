@@ -821,3 +821,9 @@ b77746dd85d60be120a98788b3de552df288cd9f	M32E	m32e_laplacian_7band_causal_ema_u1
 b77746dd85d60be120a98788b3de552df288cd9f	M32E	m32e_laplacian_7band_causal_ema_u1500	0.722222	0.791667	1.0000	2	57.0	discard	A07 U=1500 confirm
 b77746dd85d60be120a98788b3de552df288cd9f	M32E	m32e_laplacian_7band_causal_ema_u1500	0.750000	0.812500	1.0000	2	56.6	discard	A08 U=1500 confirm
 b77746dd85d60be120a98788b3de552df288cd9f	M32E	m32e_laplacian_7band_causal_ema_u1500	0.500000	0.625000	1.0000	2	56.8	discard	A09 U=1500 confirm
+bcfddb3b4f64855bae1d016520d49e931a215b67	M34F	m34f_single_trial_precue_erd_u500	0.416667	0.562500	1.0000	0	43.8	discard	A01 U=500 screen; single-trial ERD mean 0.59375 below the line
+bcfddb3b4f64855bae1d016520d49e931a215b67	M34F	m34f_single_trial_precue_erd_u500	0.402778	0.552083	1.0000	0	43.8	discard	A03 U=500 screen; single-trial ERD mean 0.59375 below the line
+bcfddb3b4f64855bae1d016520d49e931a215b67	M34F	m34f_single_trial_precue_erd_u500	0.555556	0.666667	1.0000	0	43.6	discard	A08 U=500 screen; single-trial ERD mean 0.59375 below the line
+bcfddb3b4f64855bae1d016520d49e931a215b67	M34F	m34f_slow_biglake_persistence_u500	0.680556	0.760417	1.0000	0	40.2	discard	A01 U=500 screen; slow carry mean 0.7638888888888888 below the line
+bcfddb3b4f64855bae1d016520d49e931a215b67	M34F	m34f_slow_biglake_persistence_u500	0.652778	0.739583	1.0000	0	39.0	discard	A03 U=500 screen; slow carry mean 0.7638888888888888 below the line
+bcfddb3b4f64855bae1d016520d49e931a215b67	M34F	m34f_slow_biglake_persistence_u500	0.722222	0.791667	1.0000	0	39.0	discard	A08 U=500 screen; slow carry mean 0.7638888888888888 below the line

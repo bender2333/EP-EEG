@@ -1,0 +1,45 @@
+{
+  "baseline": 0.78125,
+  "line": 0.7916666666666666,
+  "promote": [],
+  "arms": {
+    "m34f_slow_biglake_persistence_u500": {
+      "ready": true,
+      "mean": 0.7638888888888888,
+      "promote": false,
+      "details": [
+        {
+          "subject": 1,
+          "acc": 0.7604166666666666
+        },
+        {
+          "subject": 3,
+          "acc": 0.7395833333333334
+        },
+        {
+          "subject": 8,
+          "acc": 0.7916666666666666
+        }
+      ]
+    },
+    "m34f_single_trial_precue_erd_u500": {
+      "ready": true,
+      "mean": 0.59375,
+      "promote": false,
+      "details": [
+        {
+          "subject": 1,
+          "acc": 0.5625
+        },
+        {
+          "subject": 3,
+          "acc": 0.5520833333333334
+        },
+        {
+          "subject": 8,
+          "acc": 0.6666666666666666
+        }
+      ]
+    }
+  }
+}
