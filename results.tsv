@@ -443,3 +443,6 @@ bf999f3	M20G	structural	NA	NA	1.0000	1	0	keep	A01/A03/A08 structural resolvent; 
 bf999f3	M20G	star	NA	NA	1.0000	1	0	discard	credit passed (epsilon 0.738) but T-val forward rms ~3e-6 and LDA ~0.24; separation gate failed, not trained
 bf999f3	M20G	big_small	0.2021604938271605	0.4016203703703704	1.0000	1	533.4684238433838	discard	nine-subject T-val U=200 seed 0; credit passed; accuracy below published arm C 0.416; nine-subject margin mean negative; not reset because the stage product is the resolvent
 bf999f3	M20G	big_critical	0.20061728395061726	0.40046296296296297	1.0000	1	528.3761551380157	discard	same protocol as big_small; delta only 1.498x big_small; nine-subject accuracy 0.4005; exploratory paired p=0.89
+d28ad5b	M21G	big_small_diff_init	0.24742798353909468	0.43557098765432095	1.0000	3	3721.6126914024353	keep	screen mean 0.5486111111111112 promoted; 3-seed 9-subject T-val; beats C on seeds 1 and 2; margin mean still negative
+d28ad5b	M21G	big_small_sparse_diff	0.3101851851851852	0.48263888888888884	1.0000	1	409.0496380329132	discard	A01/A03/A08 U=500 below 0.54; fan-in 8 on two channels; not promoted
+d28ad5b	M21G	big_small_sparse_diff_carry	0.3148148148148148	0.4861111111111111	1.0000	1	525.8461918830872	discard	same sparse graph plus fresh carry alpha=exp(-1/2); screen mean 0.4861111111111111; not promoted
