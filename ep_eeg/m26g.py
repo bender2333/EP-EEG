@@ -333,7 +333,7 @@ def run_loso(subject, seed):
     cert1, sym1, rho1 = _check_init(g2)
     zeroshot = None
     if not pre["crashed"]:
-        zs, _ = E.evaluate_ordered(g2, packed["val"], packed["yval"], packed["ytrain"])
+        zs, _, _, _ = E.evaluate_ordered(g2, packed["val"], packed["yval"], packed["ytrain"])
         zeroshot = {"acc": zs["acc"], "kappa": zs["kappa"], "settle_rate": zs["settle_rate"]}
         log(f"zeroshot acc={zs['acc']:.6f}")
     ft = {"crashed": True, "refused": 0, "updates": 0, "certified_end": False}
