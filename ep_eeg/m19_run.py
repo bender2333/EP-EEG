@@ -11,19 +11,19 @@ from . import m14 as M
 from . import m15_common as C
 from .m18_fix import baseline_step, rms_step
 
-TRAIN_MODES = ("C", "rms_mom", "nolake", "c_skip")
-ARMS = {"C": "C", "rms_mom": "C", "nolake": "C_nolake", "c_skip": "C_skip"}
+TRAIN_MODES = ("C", "rms_mom", "nolake", "c_skip", "rms_nolake")
+ARMS = {"C": "C", "rms_mom": "C", "nolake": "C_nolake", "c_skip": "C_skip", "rms_nolake": "C_nolake"}
 
 
 def build_mode(mode, subject, seed):
     g = M.build(ARMS[mode], 14500 + 100 * subject + seed, eta=0.3)
-    if mode == "rms_mom":
+    if mode in ("rms_mom", "rms_nolake"):
         g["velocity"] = np.zeros(g["lr"].brain.connectome.synapses)
     return g
 
 
 def _step(mode, g, X, y):
-    if mode == "rms_mom":
+    if mode in ("rms_mom", "rms_nolake"):
         rms_step(g, X, y)
     else:
         baseline_step(g, X, y)
@@ -90,7 +90,7 @@ def z_outlet_predict(train_scores, test_scores):
     return ((test_scores - mu) / sd).argmax(1)
 
 
-def train_one(mode, subject, seed, U, log=print):
+def train_one(mode, subject, seed, U, log=print, stage="M19"):
     from cadence.learning import LearningPhaseError
     from eval.scoring import aggregate, fallback_class
     from ep_eeg.m14_probe import lda_scores
@@ -98,7 +98,7 @@ def train_one(mode, subject, seed, U, log=print):
     g = build_mode(mode, subject, seed)
     W0 = M.front_matrix(g)
     X, y = _windows(data, "tr")
-    batch = 128 if mode == "rms_mom" else M.BATCH
+    batch = 128 if mode in ("rms_mom", "rms_nolake") else M.BATCH
     rng = np.random.default_rng(14000 + seed + 100 * subject)
     nb = max(1, len(X) // batch)
     refused, slow = 0, []
@@ -139,11 +139,11 @@ def train_one(mode, subject, seed, U, log=print):
     pred, _rej = aggregate(act, ok, fb(ytr))
     stats = decision_stats(yte, pred, ok)
     probe = lda_scores(pools_tr, ytr, pools_te, yte)
-    wpath = C.OUT.parent / "M19" / "weights" / f"{mode}_A{subject:02d}_s{seed}_U{U}.npz"
+    wpath = C.OUT.parent / stage / "weights" / f"{mode}_A{subject:02d}_s{seed}_U{U}.npz"
     M.save_weights(g, wpath)
     np.savez_compressed(wpath, eff=np.load(wpath)["eff"], bias=np.load(wpath)["bias"],
                         front=M.front_matrix(g))
-    rec = {"stage": "M19", "block": "train", "mode": mode, "subject": subject, "seed": seed, "U": U,
+    rec = {"stage": stage, "block": "train", "mode": mode, "subject": subject, "seed": seed, "U": U,
            "split": "val", "updates": ran, "refused": refused, "crashed": crashed or ran < U,
            "wall_s": time.time() - t0, "median_step_s": float(np.median(slow)) if slow else None,
            "weights": str(wpath.relative_to(C.ROOT)), "front_rel": M.front_stats(g, W0)["rel_change"],
@@ -197,6 +197,71 @@ def isolate_one(mode, subject, seed, U):
             "margin": margin_stats(outlets_te, yte)}
 
 
+def train_pooled(U=1500, seed=0, log=print):
+    """One rms_nolake on the union of nine T training runs. Each T validation set is scored alone."""
+    from cadence.learning import LearningPhaseError
+    from ep_eeg.m14_probe import lda_scores
+    subjects = list(range(1, 10))
+    datas = {s: C.load_t(s) for s in subjects}
+    xs, ys = [], []
+    for s in subjects:
+        X, y = _windows(datas[s], "tr")
+        xs.append(X)
+        ys.append(y)
+    X = np.concatenate(xs)
+    y = np.concatenate(ys)
+    g = build_mode("rms_nolake", 0, seed)
+    # build_mode uses 14500 + 100*subject; subject 0 keeps the preregistered init seed 14500
+    W0 = M.front_matrix(g)
+    batch = 128
+    rng = np.random.default_rng(14000 + seed)
+    nb = max(1, len(X) // batch)
+    refused, slow = 0, []
+    t0 = time.time()
+    crashed = False
+    for u in range(U):
+        if u % nb == 0:
+            perm = rng.permutation(len(X))
+        sl = perm[(u % nb) * batch:(u % nb + 1) * batch]
+        ts = time.time()
+        try:
+            _step("rms_nolake", g, X[sl], y[sl])
+        except LearningPhaseError:
+            refused += 1
+        slow.append(time.time() - ts)
+        if u + 1 == 20 and (float(np.median(slow)) > 2.0 or refused > 10):
+            crashed = True
+            log(f"crash-stop u=20 median={np.median(slow):.2f}s refused={refused}")
+            break
+        if (u + 1) % 250 == 0 or u + 1 == U:
+            log(f"u={u + 1} refused={refused} t={time.time() - t0:.0f}")
+    per = []
+    for s in subjects:
+        outlets, pools_te, ok = settle_split(g, datas[s]["Xte"])
+        _, pools_tr, _ = settle_split(g, datas[s]["Xtr"])
+        yte, ytr = np.asarray(datas[s]["yte"]), np.asarray(datas[s]["ytr"])
+        stats = decision_stats(yte, outlets.argmax(1), ok)
+        probe = lda_scores(pools_tr, ytr, pools_te, yte)
+        per.append({"subject": s, "acc": stats["acc"], "kappa": stats["kappa"],
+                    "settle_rate": stats["settle_rate"], "rejected_trials": stats["rejected_trials"],
+                    "pool_lda": probe["acc_val"], "margin": margin_stats(outlets, yte)})
+        log(f"val A{s:02d} acc {stats['acc']:.3f}")
+    wpath = C.OUT.parent / "M20" / "weights" / f"pooled_rms_nolake_s{seed}_U{U}.npz"
+    M.save_weights(g, wpath)
+    z = np.load(wpath)
+    np.savez_compressed(wpath, eff=z["eff"], bias=z["bias"], front=M.front_matrix(g))
+    return {"stage": "M20", "block": "pooled", "mode": "pooled_rms_nolake", "seed": seed, "U": U,
+            "split": "val", "protocol": "cross_subject_train_pool",
+            "train_subjects": subjects, "train_windows": int(len(X)),
+            "updates": len(slow), "refused": refused, "crashed": crashed or len(slow) < U,
+            "wall_s": time.time() - t0, "front_rel": M.front_stats(g, W0)["rel_change"],
+            "certified_end": bool(M.certificate(g).get("certified")),
+            "weights": str(wpath.relative_to(C.ROOT)),
+            "per_subject": per,
+            "acc_mean": float(np.mean([row["acc"] for row in per])),
+            "kappa_mean": float(np.mean([row["kappa"] for row in per]))}
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--train", choices=TRAIN_MODES)
@@ -205,16 +270,27 @@ def main(argv=None):
     ap.add_argument("--subjects", nargs="+", type=int, default=[1, 3, 8])
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--U", type=int, default=500)
+    ap.add_argument("--stage", default="M19")
+    ap.add_argument("--pooled", action="store_true")
     a = ap.parse_args(argv)
     C.seal_or_stop()
+    if a.pooled:
+        path = C.OUT.parent / "M20" / "train" / f"pooled_rms_nolake_s0_U{a.U}.json"
+        if path.exists():
+            print("exists", path.name, flush=True)
+            return
+        rec = train_pooled(a.U, a.seed, log=lambda m: print(f"[pooled] {m}", flush=True))
+        C.write_json(path, rec)
+        print(f"pooled acc_mean {rec['acc_mean']:.3f}", flush=True)
+        return
     if a.train:
-        out = C.OUT.parent / "M19" / "train"
+        out = C.OUT.parent / a.stage / "train"
         for subject in a.subjects:
             path = out / f"{a.train}_U{a.U}_A{subject:02d}_s{a.seed}.json"
             if path.exists():
                 print("exists", path.name, flush=True)
                 continue
-            rec = train_one(a.train, subject, a.seed, a.U,
+            rec = train_one(a.train, subject, a.seed, a.U, stage=a.stage,
                             log=lambda m, s=subject: print(f"[{a.train} A{s:02d}] {m}", flush=True))
             C.write_json(path, rec)
             print(f"{a.train} A{subject:02d} acc {rec['test']['acc']:.3f} pool {rec['pool_lda']['acc_val']:.3f}",
