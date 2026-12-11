@@ -1,0 +1,21 @@
+{
+  "arm": "bsl_m27e_divisive_norm_private_wta_u1500",
+  "ready": true,
+  "mean": 0.6666666666666666,
+  "line": 0.6886111111111112,
+  "promote": false,
+  "details": [
+    {
+      "subject": 1,
+      "acc": 0.6145833333333334
+    },
+    {
+      "subject": 3,
+      "acc": 0.6875
+    },
+    {
+      "subject": 8,
+      "acc": 0.6979166666666666
+    }
+  ]
+}
