@@ -1,0 +1,1 @@
+{"stage": "M20G", "finished": "2026-12-11T07:53:39Z", "block": "finite_difference", "arch": "star", "subject": 1, "cosine": 0.9999999999982534, "max_abs": 1.0451641327957617e-06, "eps": 1e-05, "outlet": 726, "pass": true, "e_seal": {"method": "filename", "roots": ["/workspace/mne_data", "/agent/repos/EP-EEG/cache", "/agent/repos/EP-EEG/data"], "matches": []}}
