@@ -340,10 +340,12 @@ def _score_activation(g, A, ok_flat, y, ytr):
     sc.update(D._margin_stats(pooled))
     sc["confusion"] = confusion_matrix(y, pred, labels=[0, 1, 2, 3]).tolist()
     sc["pred"] = pred.tolist()
+    small_idx = g["small"].ravel()
+    big_idx = g["big"].ravel()
     feats = {
         "source": D.trial_mean(A[:, :g["ns"]].reshape(n, D.M.N_SUB, g["ns"]), ok),
-        "small": D.trial_mean(A[:, g["small"].ravel()].reshape(n, D.M.N_SUB, D.N_LAKES * D.N_SMALL), ok),
-        "big": D.trial_mean(A[:, g["big"].ravel()].reshape(n, D.M.N_SUB, D.N_BIG), ok),
+        "small": D.trial_mean(A[:, small_idx].reshape(n, D.M.N_SUB, len(small_idx)), ok),
+        "big": D.trial_mean(A[:, big_idx].reshape(n, D.M.N_SUB, len(big_idx)), ok),
     }
     return sc, feats, A.reshape(n, D.M.N_SUB, g["n"]), ok
 
