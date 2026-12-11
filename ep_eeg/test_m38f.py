@@ -46,6 +46,19 @@ def test_alignment_uses_only_the_training_trials():
     assert whitened.shape == train.shape
 
 
+def test_volt_scale_alignment_stays_positive():
+    rng = np.random.default_rng(1)
+    train = 1e-5 * rng.normal(size=(20, 22, 80))
+    cov, centered = mean_covariance(train)
+    whiten = whiten_matrix(cov)
+    scale = float(np.trace(cov) / cov.shape[0])
+    ridge = cov + EA_EPS * scale * np.eye(cov.shape[0])
+    got = whiten @ ridge @ whiten.T
+    assert np.allclose(got, np.eye(cov.shape[0]), atol=1e-6)
+    whitened = apply_whiten(centered, whiten)
+    assert np.isfinite(whitened).all()
+
+
 def test_split_lake_graph_is_certified():
     g = prepare(38000)
     from ep_eeg.m21e import certificate_now, symmetry_gap

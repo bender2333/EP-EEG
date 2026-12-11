@@ -97,7 +97,9 @@ def whiten_matrix(cov):
     scale = float(np.trace(cov) / p)
     ridge = cov + EA_EPS * scale * np.eye(p)
     evals, evecs = np.linalg.eigh(0.5 * (ridge + ridge.T))
-    if np.any(evals <= 1e-12):
+    # Recordings are in volts, so a healthy eigenvalue can sit well below 1e-12.
+    # The preregistered ridge is relative. Reject only a non-positive eigenvalue.
+    if np.any(evals <= 0.0):
         raise RuntimeError("alignment covariance is not positive definite")
     return (evecs * (evals ** -0.5)) @ evecs.T
 
