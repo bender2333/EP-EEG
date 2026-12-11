@@ -451,3 +451,12 @@ b1d6a8a	M11	Cep_lost_restart3	NA	NA	NA	1	NA	crash	third container restart ~01:14
 41853b0	M20F	scaffold_A01	0.000000	0.250000	1.0000	1	30	discard	screen seed 0 U=500 nudge=0.0495161 std_floor=5.15653e-05 margin=-0.000337844 settle=1.0 rejected=0 promote=False
 41853b0	M20F	scaffold_A03	0.000000	0.250000	1.0000	1	34	discard	screen seed 0 U=500 nudge=0 std_floor=3.95618e-05 margin=-3.63922e-05 settle=1.0 rejected=0 promote=False
 41853b0	M20F	scaffold_A08	0.000000	0.250000	1.0000	1	34	discard	screen seed 0 U=500 nudge=0 std_floor=4.37827e-05 margin=-0.000154144 settle=1.0 rejected=0 promote=False
+2177246	M21F	dale_mild_shunt_A01	0.000000	0.250000	1.0000	1	21	discard	screen seed 0 U=500 nudge=0.00960554 readout_std=4.17354e-05 margin=-4.22123e-05 settle=1.0 rejected=0 promote=False
+2177246	M21F	dale_mild_shunt_A03	0.000000	0.250000	1.0000	1	22	discard	screen seed 0 U=500 nudge=NA readout_std=4.40319e-05 margin=-1.46397e-05 settle=1.0 rejected=0 promote=False
+2177246	M21F	dale_mild_shunt_A08	0.000000	0.250000	1.0000	1	21	discard	screen seed 0 U=500 nudge=0.00992146 readout_std=4.50087e-05 margin=-3.46171e-05 settle=1.0 rejected=0 promote=False
+2177246	M21F	dale_positive_drive_bridge_A01	0.000000	0.250000	1.0000	1	14	discard	screen seed 0 U=500 nudge=0.00681017 readout_std=4.18525e-05 margin=-1.63413e-05 settle=1.0 rejected=0 promote=False
+2177246	M21F	dale_positive_drive_bridge_A03	0.000000	0.250000	1.0000	1	13	discard	screen seed 0 U=500 nudge=0.00875096 readout_std=4.29964e-05 margin=-2.64155e-05 settle=1.0 rejected=0 promote=False
+2177246	M21F	dale_positive_drive_bridge_A08	0.000000	0.250000	1.0000	1	13	discard	screen seed 0 U=500 nudge=0.0106344 readout_std=4.49426e-05 margin=-1.97943e-05 settle=1.0 rejected=0 promote=False
+2177246	M21F	dale_readout_setpoint_A01	0.000000	0.250000	1.0000	1	18	discard	screen seed 0 U=500 nudge=NA readout_std=9.99553e-05 margin=-2.98439e-06 settle=1.0 rejected=0 promote=False
+2177246	M21F	dale_readout_setpoint_A03	0.000000	0.250000	1.0000	1	19	discard	screen seed 0 U=500 nudge=0.0562714 readout_std=0.000121295 margin=-1.43026e-05 settle=1.0 rejected=0 promote=False
+2177246	M21F	dale_readout_setpoint_A08	0.000000	0.250000	1.0000	1	18	discard	screen seed 0 U=500 nudge=0.0811196 readout_std=0.000106064 margin=-6.53198e-06 settle=1.0 rejected=0 promote=False
