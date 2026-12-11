@@ -1,11 +1,13 @@
 """Frozen preprocessing and dual-track feature encoding (ADR-0004, ADR-0005).
 
 Order: per-run mean removal, EOG->EEG per-channel linear regression fitted on
-T runs 0-3 only, 4-35 Hz zero-phase band-pass per run, per-channel Z-score with
-T run 0-3 statistics, 11 sub-windows (cue+0.5..cue+3.5 s, 500 ms / 250 ms),
-Track-1 (mu/beta log power) or Track-2 (Hjorth), per-feature standardisation
-fitted on training sub-windows, tanh(x/3) soft compression.
-No channel-mixing transform is applied to EEG.
+T runs 0-3 only, optional common-average reference, 4-35 Hz zero-phase
+band-pass per run, per-channel Z-score with T run 0-3 statistics, 11
+sub-windows (cue+0.5..cue+3.5 s, 500 ms / 250 ms), Track-1 (mu/beta log power)
+or Track-2 (Hjorth), per-feature standardisation fitted on training
+sub-windows, tanh(x/3) soft compression.
+The default path does not mix EEG channels. ``spatial="car"`` subtracts the
+22-lead mean after the EOG regression and before the band-pass.
 """
 from __future__ import annotations
 
@@ -42,33 +44,40 @@ class Preproc:
     eog_coef: np.ndarray  # (22, 4) incl intercept
     mean: np.ndarray
     std: np.ndarray
+    spatial: str = ""
 
 
 _SOS = butter(4, [4.0, 35.0], btype="band", fs=FS, output="sos")
 
 
-def _clean(eeg, eog, coef):
+def _clean(eeg, eog, coef, spatial=""):
     eeg = eeg - eeg.mean(1, keepdims=True)
     eog = eog - eog.mean(1, keepdims=True)
     X = np.vstack([eog, np.ones((1, eog.shape[1]))])
     out = eeg - coef @ X
+    if spatial == "car":
+        out = out - out.mean(0, keepdims=True)
+    elif spatial != "":
+        raise ValueError(f"unknown spatial operator {spatial!r}")
     return sosfiltfilt(_SOS, out, axis=1)
 
 
-def fit_preproc(train_runs):
+def fit_preproc(train_runs, spatial=""):
+    if spatial not in ("", "car"):
+        raise ValueError(f"unknown spatial operator {spatial!r}")
     E = np.hstack([r[0] - r[0].mean(1, keepdims=True) for r in train_runs])
     O = np.hstack([r[1] - r[1].mean(1, keepdims=True) for r in train_runs])
     X = np.vstack([O, np.ones((1, O.shape[1]))])
     coef = np.linalg.lstsq(X.T, E.T, rcond=None)[0].T
-    F = np.hstack([_clean(r[0], r[1], coef) for r in train_runs])
-    return Preproc(coef, F.mean(1, keepdims=True), F.std(1, keepdims=True))
+    F = np.hstack([_clean(r[0], r[1], coef, spatial) for r in train_runs])
+    return Preproc(coef, F.mean(1, keepdims=True), F.std(1, keepdims=True), spatial)
 
 
 def epochs(runs, pp: Preproc):
     """Cleaned, z-scored trial segments (n, 22, 750) and labels."""
     xs, ys = [], []
     for eeg, eog, on, lab in runs:
-        c = (_clean(eeg, eog, pp.eog_coef) - pp.mean) / pp.std
+        c = (_clean(eeg, eog, pp.eog_coef, pp.spatial) - pp.mean) / pp.std
         for o, l in zip(on, lab):
             xs.append(c[:, o + WIN_START:o + WIN_START + SEG_LEN]); ys.append(l)
     return np.asarray(xs), np.asarray(ys)
