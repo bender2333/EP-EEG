@@ -6,8 +6,8 @@ import numpy as np
 
 from ep_eeg.m20d import (
     BANDS, BUDGET, FREE_CAP, LAKES, N_BIG, N_OUT, N_SMALL, NL, PATHS, ARMS,
-    build, certificate, free_mass, hop_gain, incoming, lake_of_channel, layer_index,
-    sensory, square_pool,
+    build, certificate, condition_sensory, free_mass, hop_gain, incoming, lake_of_channel,
+    layer_index, sensory, square_pool,
 )
 
 
@@ -102,6 +102,36 @@ def test_graph_is_certified_symmetric_and_degree_matched():
         if arm.endswith("joint"):
             os_ = hop_gain(pre, post, eff, slope, lid, lid, 3, 1)
             assert abs(os_ - BUDGET["joint"] / 3) < 1e-8, os_
+
+
+def test_sensory_is_excitatory_and_bridge_is_matched():
+    g = build("band_hier", 5)
+    eff = np.asarray(g["lr"].brain.efficacy, float)
+    sense = g["path"] == PATHS["sense"]
+    assert np.all(eff[sense] > 0)
+    small, big = g["small"].ravel(), g["big"].ravel()
+    pre, post = g["pre"], g["post"]
+    bridge = g["path"] == PATHS["bridge"]
+
+    def w(a, b):
+        m = bridge & (((pre == a) & (post == b)) | ((pre == b) & (post == a)))
+        return float(np.abs(eff[m]).mean())
+
+    matched = [w(int(small[i]), int(big[i])) for i in range(len(small))]
+    off = w(int(small[0]), int(big[1]))
+    assert min(matched) > 20 * off
+
+
+def test_conditioning_sets_drive_rms_without_labels():
+    g = build("spatial_hier", 9)
+    rng = np.random.default_rng(2)
+    src = rng.uniform(0.05, 0.5, size=(128, g["ns"]))
+    info = condition_sensory(g, src)
+    assert info["v_rms_median"] == np.float64(1.0) or abs(info["v_rms_median"] - 1.0) < 1e-6
+    assert certificate(g)["certified"]
+    eff = np.asarray(g["lr"].brain.efficacy, float)
+    assert np.all(eff[g["path"] == PATHS["sense"]] > 0)
+    assert free_mass(g) <= FREE_CAP + 1e-9
 
 
 def test_random_drive_settles_and_sources_stay_clamped():

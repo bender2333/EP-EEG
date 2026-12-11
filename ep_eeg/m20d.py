@@ -57,7 +57,14 @@ FREE_STEPS = 2000
 EVAL_STEPS = 4000
 BATCH = 64
 FREE_CAP = 0.90
-SENSE_CAP = 0.60
+# One-way sensory mass is outside the cascade certificate. The cap only keeps
+# the operating-point slope alive. 8 allows a training-set drive RMS of 1
+# (see condition_sensory); the pre-revision cap of 0.60 could not.
+SENSE_CAP = 8.0
+V_RMS = 1.0
+# Off-diagonal bridge edges are this fraction of the matched edge, so a
+# non-negative lake state is not cancelled before it reaches the big lake.
+BRIDGE_OFF = 0.02
 # Max weighted incoming mass of each pathway after the uniform-magnitude scale.
 # read and joint are spent on the outlet, the heavy side of a 12-to-4 cut.
 BUDGET = {
@@ -176,6 +183,26 @@ def _bipartite(bucket, left, right, rng, path):
             _pair(bucket, int(i), int(j), 1.0 if rng.random() < 0.5 else -1.0, path)
 
 
+def _bridge(bucket, small, big, rng):
+    """Matched excitatory pairs, plus a 2% random-sign residual on the other pairs.
+
+    small.ravel()[k] ↔ big.ravel()[k] carries the mass. Lake k's neurons therefore
+    have private excitatory entries into the big lake; recurrence and the residual
+    mix them. Every pair still exists.
+    """
+    left, right = np.asarray(small, int).ravel(), np.asarray(big, int).ravel()
+    if len(left) != len(right):
+        raise RuntimeError("bridge match needs equally wide lakes")
+    n = len(left)
+    for i in range(n):
+        for j in range(n):
+            if i == j:
+                mag = 1.0
+            else:
+                mag = BRIDGE_OFF * (1.0 if rng.random() < 0.5 else -1.0)
+            _pair(bucket, int(left[i]), int(right[j]), mag, "bridge")
+
+
 def layout(n_sources):
     small0 = n_sources
     big0 = small0 + N_LAKES * N_SMALL
@@ -205,17 +232,19 @@ def build(arm, init_seed, eta=ETA):
     owners = source_owners(spatial)
     small, big, out, n = layout(n_sources)
     bucket = {"pre": [], "post": [], "eff": [], "path": []}
-    # Direct sensory input: one-way, aperture-local. Sources stay clamped.
+    # Direct sensory input: one-way, aperture-local, excitatory. Power is
+    # non-negative; a random sign would cancel it. Magnitudes differ so the
+    # four neurons of a lake are not copies. condition_sensory sets the scale.
     for s in range(n_sources):
         posts = small[int(owners[s])]
-        sign = np.array([1.0 if rng.random() < 0.5 else -1.0 for _ in posts])
-        _push(bucket, np.full(len(posts), s), posts, sign, "sense")
+        mag = rng.uniform(0.5, 1.5, size=len(posts))
+        _push(bucket, np.full(len(posts), s), posts, mag, "sense")
     for li in range(N_LAKES):
         nodes = small[li]
         for a in range(N_SMALL):
             for b in range(a + 1, N_SMALL):
                 _pair(bucket, int(nodes[a]), int(nodes[b]), 1.0 if rng.random() < 0.5 else -1.0, "local_s")
-    _bipartite(bucket, small.ravel(), big.ravel(), rng, "bridge")
+    _bridge(bucket, small, big, rng)
     big_all = big.ravel()
     for a in range(N_BIG):
         for b in range(a + 1, N_BIG):
@@ -301,6 +330,37 @@ def project(g, free_cap=FREE_CAP, sense_cap=SENSE_CAP):
 
 def certificate(g):
     return cd.certificate(g["lr"].brain, sources=range(g["ns"])).to_dict()
+
+
+def condition_sensory(g, sources, v_rms=V_RMS, cap=SENSE_CAP):
+    """Per small-lake neuron, rescale excitatory sensory weights on training drives.
+
+    ``sources`` is (rows, n_sources) from the training sub-windows only. Labels
+    and the validation split are not read. The target is a linear-drive RMS of
+    ``v_rms``; a neuron that would cross ``cap`` is stopped at the cap.
+    """
+    sources = np.asarray(sources, float)
+    if sources.ndim != 2 or sources.shape[1] != g["ns"]:
+        raise ValueError("sensory conditioning needs one training row per drive")
+    eff = np.asarray(g["lr"].brain.efficacy, float).copy()
+    pre, post, lip = g["pre"], g["post"], g["lip"]
+    sense = g["path"] == PATHS["sense"]
+    eff = np.where(sense, np.abs(eff), eff)
+    rms_out = []
+    for neuron in g["small"].ravel():
+        m = sense & (post == int(neuron))
+        drive = sources[:, pre[m]] @ eff[m]
+        rms = float(np.sqrt(np.mean(drive ** 2)))
+        if rms > 0:
+            eff[m] *= v_rms / rms
+        mass = float(np.sum(np.abs(eff[m]) * lip[pre[m]]))
+        if mass > cap:
+            eff[m] *= cap / mass
+        drive = sources[:, pre[m]] @ eff[m]
+        rms_out.append(float(np.sqrt(np.mean(drive ** 2))))
+    g["lr"].brain = g["lr"].brain.with_parameters(efficacy=eff, bias=np.asarray(g["lr"].brain.bias, float))
+    return {"v_rms_target": float(v_rms), "v_rms_median": float(np.median(rms_out)),
+            "v_rms_min": float(np.min(rms_out)), "sense_cap": float(cap)}
 
 
 def free_mass(g):
@@ -613,6 +673,8 @@ def run_job(subject, arm, seed, U, log=print):
     packed = pack(data, arm)
     init = 21000 + 100 * int(subject) + int(seed)
     g = build(arm, init, eta=ETA)
+    xtr, _ytr = _flat(packed, "train")
+    sense_cond = condition_sensory(g, xtr)
     cert0 = certificate(g)
     if not cert0.get("certified"):
         raise RuntimeError(f"init certificate failed: {cert0}")
@@ -635,7 +697,7 @@ def run_job(subject, arm, seed, U, log=print):
             "neurons": g["n"], "sources": g["ns"], "synapses": int(g["conn"].synapses),
             "joint": bool(g["spec"]["joint"]), "spatial": bool(g["spec"]["spatial"]),
         },
-        "cert_init": cert0, "train": tr, "test": te, "train_score": {k: v for k, v in tr_sc.items() if k != "pred"},
+        "cert_init": cert0, "sense_condition": sense_cond, "train": tr, "test": te, "train_score": {k: v for k, v in tr_sc.items() if k != "pred"},
         "probes": probes(tr_feats, packed["ytrain"], te_feats, packed["yval"]),
         "pred": pred, "y": packed["yval"].tolist(),
         "data_sha256": hashlib.sha256(
