@@ -623,3 +623,9 @@ a9c46f6ca0eb0a736197fcd46d17aa39b5d72feb	M26E	bsl_carry_logpower_mubeta	0.555556
 7f2f4c906445ee4a604af2a62adafc74f31939bd	M28H	unified_logpower_mubeta_per_lake_gain_u1500	0.291667	0.468750	1.0000	0	104.0	discard	A01 U=1500 screen
 7f2f4c906445ee4a604af2a62adafc74f31939bd	M28H	unified_logpower_mubeta_per_lake_gain_u1500	0.319444	0.489583	1.0000	0	101.6	discard	A03 U=1500 screen
 7f2f4c906445ee4a604af2a62adafc74f31939bd	M28H	unified_logpower_mubeta_per_lake_gain_u1500	0.166667	0.375000	1.0000	0	101.6	discard	A08 U=1500 screen
+d5b5fd736855d8ada95afc1dca496e9cb7859300	M29H	unified_logpower_sphere_w_u500	0.000000	0.250000	1.0000	0	37.3	discard	A01 U=500 screen
+d5b5fd736855d8ada95afc1dca496e9cb7859300	M29H	unified_logpower_sphere_w_u500	0.444444	0.583333	1.0000	0	37.4	discard	A08 U=500 screen
+d5b5fd736855d8ada95afc1dca496e9cb7859300	M29H	unified_logpower_sphere_w_u500	0.444444	0.583333	1.0000	0	37.7	discard	A03 U=500 screen
+d5b5fd736855d8ada95afc1dca496e9cb7859300	M29H	unified_logpower_sphere_w_u1500	0.180556	0.385417	1.0000	0	105.3	discard	A01 U=1500 screen
+d5b5fd736855d8ada95afc1dca496e9cb7859300	M29H	unified_logpower_sphere_w_u1500	0.250000	0.437500	1.0000	0	104.6	discard	A03 U=1500 screen
+d5b5fd736855d8ada95afc1dca496e9cb7859300	M29H	unified_logpower_sphere_w_u1500	0.180556	0.385417	1.0000	0	104.5	discard	A08 U=1500 screen
