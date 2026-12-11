@@ -4,7 +4,7 @@ Free synapses are copied from spatial_hier. Each band receives a copy of the
 sensory map. The carry is exp(-1/2) on the big lake.
 """
 from __future__ import annotations
-import argparse, json, os
+import argparse, json, os, time
 
 for _k in ("OMP_NUM_THREADS", "MKL_NUM_THREADS", "OPENBLAS_NUM_THREADS", "NUMBA_NUM_THREADS"):
     os.environ.setdefault(_k, "1")
