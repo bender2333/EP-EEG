@@ -465,7 +465,7 @@ def run_lap(subject, seed):
         sc, feats, A, ok = E.evaluate_ordered(g, packed["val"], packed["yval"], packed["ytrain"])
         tr_sc, tr_feats, Atr, oktr = E.evaluate_ordered(g, packed["train"], packed["ytrain"], packed["ytrain"])
         n = len(packed["yval"])
-        means = D.trial_mean(A[:, g["out"]].reshape(n, D.M.N_SUB, 4), ok.reshape(n, D.M.N_SUB))
+        means = D.trial_mean(A[:, :, g["out"]], ok)
         sc["class_margin"] = class_margin(means, packed["yval"])
         sc["activity_modes"] = activity_mode_split(means)
         sc["pred"] = sc.get("pred")
