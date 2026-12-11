@@ -342,8 +342,8 @@ def _score_activation(g, A, ok_flat, y, ytr):
     sc["pred"] = pred.tolist()
     feats = {
         "source": D.trial_mean(A[:, :g["ns"]].reshape(n, D.M.N_SUB, g["ns"]), ok),
-        "small": D.trial_mean(A[:, g["small"].ravel()].reshape(n, D.M.N_SUB, D.N_LAKES * D.N_SMALL), ok),
-        "big": D.trial_mean(A[:, g["big"].ravel()].reshape(n, D.M.N_SUB, D.N_BIG), ok),
+        "small": D.trial_mean(A[:, g["small"].ravel()].reshape(n, D.M.N_SUB, np.asarray(g["small"]).size), ok),
+        "big": D.trial_mean(A[:, g["big"].ravel()].reshape(n, D.M.N_SUB, np.asarray(g["big"]).size), ok),
     }
     return sc, feats, A.reshape(n, D.M.N_SUB, g["n"]), ok
 
