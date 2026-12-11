@@ -617,3 +617,9 @@ a9c46f6ca0eb0a736197fcd46d17aa39b5d72feb	M26E	bsl_carry_logpower_mubeta	0.263889
 a9c46f6ca0eb0a736197fcd46d17aa39b5d72feb	M26E	bsl_carry_logpower_mubeta	0.430556	0.572917	1.0000	2	10.8	keep	A07 U=500 confirm
 a9c46f6ca0eb0a736197fcd46d17aa39b5d72feb	M26E	bsl_carry_logpower_mubeta	0.527778	0.645833	1.0000	2	10.7	keep	A08 U=500 confirm
 a9c46f6ca0eb0a736197fcd46d17aa39b5d72feb	M26E	bsl_carry_logpower_mubeta	0.555556	0.666667	1.0000	2	10.7	keep	A09 U=500 confirm
+cacda81cb987906e21de513612e8b03a9ffd3837	M28F	bsl_m26e_outlet_lateral_inhibition	0.388889	0.541667	1.0000	0	10.4	discard	A01 U=500 screen margin=0.00984368 feet_pred=1 mass=0.892951 gap=0 promote=False
+cacda81cb987906e21de513612e8b03a9ffd3837	M28F	bsl_m26e_outlet_lateral_inhibition	0.527778	0.645833	1.0000	0	8.8	discard	A03 U=500 screen margin=0.00917003 feet_pred=20 mass=0.825719 gap=0 promote=False
+cacda81cb987906e21de513612e8b03a9ffd3837	M28F	bsl_m26e_outlet_lateral_inhibition	0.583333	0.687500	1.0000	0	8.9	discard	A08 U=500 screen margin=0.00955502 feet_pred=34 mass=0.899353 gap=0 promote=False
+cacda81cb987906e21de513612e8b03a9ffd3837	M28F	bsl_m26e_outlet_wta_plus_homeostasis	0.388889	0.541667	1.0000	0	8.6	discard	A01 U=500 screen margin=0.00984361 feet_pred=1 mass=0.892951 gap=0 promote=False
+cacda81cb987906e21de513612e8b03a9ffd3837	M28F	bsl_m26e_outlet_wta_plus_homeostasis	0.527778	0.645833	1.0000	0	8.6	discard	A03 U=500 screen margin=0.00917007 feet_pred=20 mass=0.825718 gap=0 promote=False
+cacda81cb987906e21de513612e8b03a9ffd3837	M28F	bsl_m26e_outlet_wta_plus_homeostasis	0.583333	0.687500	1.0000	0	8.7	discard	A08 U=500 screen margin=0.0095551 feet_pred=34 mass=0.899354 gap=0 promote=False
