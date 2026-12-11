@@ -1,0 +1,46 @@
+{
+  "line": 0.74,
+  "promote": [
+    "m33f_7band_causal_tonic_ema_u1500"
+  ],
+  "arms": {
+    "m33f_7band_causal_tonic_ema_u1500": {
+      "ready": true,
+      "mean": 0.75,
+      "promote": true,
+      "details": [
+        {
+          "subject": 1,
+          "acc": 0.6875
+        },
+        {
+          "subject": 3,
+          "acc": 0.75
+        },
+        {
+          "subject": 8,
+          "acc": 0.8125
+        }
+      ]
+    },
+    "m33f_7band_precue_resting_erd_u1500": {
+      "ready": true,
+      "mean": 0.7326388888888888,
+      "promote": false,
+      "details": [
+        {
+          "subject": 1,
+          "acc": 0.6666666666666666
+        },
+        {
+          "subject": 3,
+          "acc": 0.71875
+        },
+        {
+          "subject": 8,
+          "acc": 0.8125
+        }
+      ]
+    }
+  }
+}
