@@ -650,3 +650,9 @@ c7495ecb0c0f28fd03b5c03464064eb946116723	M27E	bsl_carry_logpower_4band_u500	0.59
 9b850ae64eae4864bb8634eef6f1f45a5ca0fd7b	M27E	bsl_carry_logpower_mubeta_u1500	0.652778	0.739583	1.0000	2	24.8	keep	A08 U=1500 confirm
 9b850ae64eae4864bb8634eef6f1f45a5ca0fd7b	M27E	bsl_carry_logpower_mubeta_u1500	0.513889	0.635417	1.0000	2	25.3	keep	A07 U=1500 confirm
 9b850ae64eae4864bb8634eef6f1f45a5ca0fd7b	M27E	bsl_carry_logpower_mubeta_u1500	0.611111	0.708333	1.0000	2	25.2	keep	A09 U=1500 confirm
+c5db7117010ffc504574d464495a2148ee5b85e7	M29F	bsl_m27e_cortical_divisive_norm_u1500	0.555556	0.666667	1.0000	0	23.9	discard	A01 U=1500 screen margin=0.00505317 mass=0.89992 gap=0 promote=False
+c5db7117010ffc504574d464495a2148ee5b85e7	M29F	bsl_m27e_cortical_divisive_norm_u1500	0.569444	0.677083	1.0000	0	22.9	discard	A03 U=1500 screen margin=0.00978198 mass=0.891881 gap=0 promote=False
+c5db7117010ffc504574d464495a2148ee5b85e7	M29F	bsl_m27e_cortical_divisive_norm_u1500	0.625000	0.718750	1.0000	0	23.4	discard	A08 U=1500 screen margin=0.01021 mass=0.898625 gap=0 promote=False
+c5db7117010ffc504574d464495a2148ee5b85e7	M29F	bsl_m27e_private_readout_wta_u1500	0.513889	0.635417	1.0000	0	24.6	discard	A01 U=1500 screen margin=0.00643887 mass=0.899999 gap=0 promote=False
+c5db7117010ffc504574d464495a2148ee5b85e7	M29F	bsl_m27e_private_readout_wta_u1500	0.583333	0.687500	1.0000	0	23.5	discard	A03 U=1500 screen margin=0.00940867 mass=0.899999 gap=0 promote=False
+c5db7117010ffc504574d464495a2148ee5b85e7	M29F	bsl_m27e_private_readout_wta_u1500	0.611111	0.708333	1.0000	0	23.3	discard	A08 U=1500 screen margin=0.0135354 mass=0.899999 gap=0 promote=False
