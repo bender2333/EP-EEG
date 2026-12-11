@@ -1,7 +1,8 @@
 """Frozen preprocessing and dual-track feature encoding (ADR-0004, ADR-0005).
 
 Order: per-run mean removal, EOG->EEG per-channel linear regression fitted on
-T runs 0-3 only, 4-35 Hz zero-phase band-pass per run, per-channel Z-score with
+T runs 0-3 only, 4-35 Hz zero-phase band-pass per run (M37F can pass another
+band; the default remains 4-35 Hz), per-channel Z-score with
 T run 0-3 statistics, 11 sub-windows (cue+0.5..cue+3.5 s, 500 ms / 250 ms),
 Track-1 (mu/beta log power) or Track-2 (Hjorth), per-feature standardisation
 fitted on training sub-windows, tanh(x/3) soft compression.
@@ -47,28 +48,43 @@ class Preproc:
 _SOS = butter(4, [4.0, 35.0], btype="band", fs=FS, output="sos")
 
 
-def _clean(eeg, eog, coef):
+def band_sos(band=(4.0, 35.0)):
+    """Order-4 zero-phase band. (4, 35) returns the historical filter."""
+    lo, hi = float(band[0]), float(band[1])
+    if (lo, hi) == (4.0, 35.0):
+        return _SOS
+    if not (0.0 < lo < hi < FS / 2.0):
+        raise ValueError(f"band {band} is outside (0, Nyquist)")
+    return butter(4, [lo, hi], btype="band", fs=FS, output="sos")
+
+
+def _clean(eeg, eog, coef, sos=None):
     eeg = eeg - eeg.mean(1, keepdims=True)
     eog = eog - eog.mean(1, keepdims=True)
     X = np.vstack([eog, np.ones((1, eog.shape[1]))])
     out = eeg - coef @ X
-    return sosfiltfilt(_SOS, out, axis=1)
+    return sosfiltfilt(_SOS if sos is None else sos, out, axis=1)
 
 
-def fit_preproc(train_runs):
+def fit_preproc(train_runs, band=(4.0, 35.0)):
+    sos = band_sos(band)
     E = np.hstack([r[0] - r[0].mean(1, keepdims=True) for r in train_runs])
     O = np.hstack([r[1] - r[1].mean(1, keepdims=True) for r in train_runs])
     X = np.vstack([O, np.ones((1, O.shape[1]))])
     coef = np.linalg.lstsq(X.T, E.T, rcond=None)[0].T
-    F = np.hstack([_clean(r[0], r[1], coef) for r in train_runs])
-    return Preproc(coef, F.mean(1, keepdims=True), F.std(1, keepdims=True))
+    F = np.hstack([_clean(r[0], r[1], coef, sos) for r in train_runs])
+    pp = Preproc(coef, F.mean(1, keepdims=True), F.std(1, keepdims=True))
+    pp.sos = sos
+    pp.band = (float(band[0]), float(band[1]))
+    return pp
 
 
 def epochs(runs, pp: Preproc):
     """Cleaned, z-scored trial segments (n, 22, 750) and labels."""
+    sos = getattr(pp, "sos", None)
     xs, ys = [], []
     for eeg, eog, on, lab in runs:
-        c = (_clean(eeg, eog, pp.eog_coef) - pp.mean) / pp.std
+        c = (_clean(eeg, eog, pp.eog_coef, sos) - pp.mean) / pp.std
         for o, l in zip(on, lab):
             xs.append(c[:, o + WIN_START:o + WIN_START + SEG_LEN]); ys.append(l)
     return np.asarray(xs), np.asarray(ys)
