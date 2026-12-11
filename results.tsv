@@ -812,3 +812,5 @@ e025aafb9688df6dbbf367b299c51ac12c24cee3	M35E	m35e_laplacian_prefiltered_shrinka
 e025aafb9688df6dbbf367b299c51ac12c24cee3	M35E	m35e_overlapping_13band_csp_ema	0.722222	0.791667	1.0000	2	51.0	discard	A08 U=1500 confirm
 e025aafb9688df6dbbf367b299c51ac12c24cee3	M35E	m35e_laplacian_prefiltered_shrinkage_csp_ema	0.680556	0.760417	1.0000	2	34.0	discard	A09 U=1500 confirm
 e025aafb9688df6dbbf367b299c51ac12c24cee3	M35E	m35e_overlapping_13band_csp_ema	0.583333	0.687500	1.0000	2	52.1	discard	A09 U=1500 confirm
+1439379	M25G	m25g_phasic_tonic_laplacian_shrinkage_csp_decay	0.5848765432098766	0.6886574074074076	1.0000	3	1265.2696537971497	discard	three-seed mean matches M24G to 2.5e-17; sign test vs M21C p=0.5078125; not crowned
+1439379	M25G	m25g_segregated_magnocellular_parvocellular_8band_laplacian_decay	0.6121399176954733	0.7091049382716049	1.0000	3	1453.7043204307556	discard	point estimate 0.7091049382716049; sign test vs M21C 7/1/1 p=0.0703125; not crowned
