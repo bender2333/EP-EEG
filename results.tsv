@@ -581,3 +581,9 @@ db250dfeb37f190e64072189dfbbd591b4f35be3	M24E	bsl_carry_fresh_half_u1500_cosine	
 db250dfeb37f190e64072189dfbbd591b4f35be3	M24E	bsl_carry_fresh_half_diff_out	0.291667	0.468750	1.0000	0	8.9	discard	A01 U=500 screen
 db250dfeb37f190e64072189dfbbd591b4f35be3	M24E	bsl_carry_fresh_half_diff_out	0.347222	0.510417	1.0000	0	9.3	discard	A03 U=500 screen
 db250dfeb37f190e64072189dfbbd591b4f35be3	M24E	bsl_carry_fresh_half_diff_out	0.458333	0.593750	1.0000	0	9.4	discard	A08 U=500 screen
+23eaa9728b964ef9e68e522099b19fc7f51e5c41	M25E	bsl_carry_plateau500_cosine1500	0.472222	0.604167	1.0000	0	20.2	discard	A01 U=1500 screen
+23eaa9728b964ef9e68e522099b19fc7f51e5c41	M25E	bsl_carry_plateau500_cosine1500	0.361111	0.520833	1.0000	0	20.8	discard	A03 U=1500 screen
+23eaa9728b964ef9e68e522099b19fc7f51e5c41	M25E	bsl_carry_plateau500_cosine1500	0.388889	0.541667	1.0000	0	21.7	discard	A08 U=1500 screen
+23eaa9728b964ef9e68e522099b19fc7f51e5c41	M25E	bsl_carry_hetero_timescales	0.277778	0.458333	1.0000	0	9.6	discard	A01 U=500 screen
+23eaa9728b964ef9e68e522099b19fc7f51e5c41	M25E	bsl_carry_hetero_timescales	0.375000	0.531250	1.0000	0	9.7	discard	A03 U=500 screen
+23eaa9728b964ef9e68e522099b19fc7f51e5c41	M25E	bsl_carry_hetero_timescales	0.472222	0.604167	1.0000	0	9.5	discard	A08 U=500 screen
