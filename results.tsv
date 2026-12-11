@@ -476,3 +476,12 @@ a7d3cf5	M20D	spatial_hier_A01_s0_prerev	0.0000	0.2500	1.0000	1	9	discard	pre-rev
 4b98738	M20D	spatial_joint_A01_s0	0.2500	0.4375	1.0000	1	7	discard	M20D spatial_joint A01 s0 U=500 eta=0.3 refused=0 cert=1
 4b98738	M20D	spatial_joint_A03_s0	0.1389	0.3542	1.0000	1	10	discard	M20D spatial_joint A03 s0 U=500 eta=0.3 refused=0 cert=1
 4b98738	M20D	spatial_joint_A08_s0	0.3333	0.5000	1.0000	1	9	discard	M20D spatial_joint A08 s0 U=500 eta=0.3 refused=0 cert=1
+4f4801095f27bfe836a65c74345645bab705f643	M21E	bsl_soft_small	0.430556	0.572917	1.0000	0	6.9	discard	A08 U=500 screen
+4f4801095f27bfe836a65c74345645bab705f643	M21E	bsl_soft_small	0.250000	0.437500	1.0000	0	7.0	discard	A03 U=500 screen
+4f4801095f27bfe836a65c74345645bab705f643	M21E	bsl_soft_small	0.277778	0.458333	1.0000	0	7.0	discard	A01 U=500 screen
+4f4801095f27bfe836a65c74345645bab705f643	M21E	bsl_soft_big	0.250000	0.437500	1.0000	0	6.7	discard	A03 U=500 screen
+4f4801095f27bfe836a65c74345645bab705f643	M21E	bsl_soft_big	0.277778	0.458333	1.0000	0	6.8	discard	A01 U=500 screen
+4f4801095f27bfe836a65c74345645bab705f643	M21E	bsl_soft_big	0.472222	0.604167	1.0000	0	6.8	discard	A08 U=500 screen
+4f4801095f27bfe836a65c74345645bab705f643	M21E	bsl_carry_shuffled	0.277778	0.458333	1.0000	0	7.0	discard	A01 U=500 screen
+4f4801095f27bfe836a65c74345645bab705f643	M21E	bsl_carry_shuffled	0.305556	0.479167	1.0000	0	7.6	discard	A03 U=500 screen
+4f4801095f27bfe836a65c74345645bab705f643	M21E	bsl_carry_shuffled	0.458333	0.593750	1.0000	0	7.6	discard	A08 U=500 screen
