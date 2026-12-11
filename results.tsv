@@ -485,3 +485,12 @@ a7d3cf5	M20D	spatial_hier_A01_s0_prerev	0.0000	0.2500	1.0000	1	9	discard	pre-rev
 4f4801095f27bfe836a65c74345645bab705f643	M21E	bsl_carry_shuffled	0.277778	0.458333	1.0000	0	7.0	discard	A01 U=500 screen
 4f4801095f27bfe836a65c74345645bab705f643	M21E	bsl_carry_shuffled	0.305556	0.479167	1.0000	0	7.6	discard	A03 U=500 screen
 4f4801095f27bfe836a65c74345645bab705f643	M21E	bsl_carry_shuffled	0.458333	0.593750	1.0000	0	7.6	discard	A08 U=500 screen
+b63c29dbafa22e4b8f7e3e19ddd3ce2ffc02a83e	M22E	bsl_carry_fresh_half	0.472222	0.604167	1.0000	0	9.3	screen	A08 U=500 screen
+b63c29dbafa22e4b8f7e3e19ddd3ce2ffc02a83e	M22E	bsl_carry_fresh_half	0.347222	0.510417	1.0000	0	9.3	screen	A03 U=500 screen
+b63c29dbafa22e4b8f7e3e19ddd3ce2ffc02a83e	M22E	bsl_carry_fresh_half	0.305556	0.479167	1.0000	0	9.5	screen	A01 U=500 screen
+b63c29dbafa22e4b8f7e3e19ddd3ce2ffc02a83e	M22E	bsl_carry_fresh_slow	0.291667	0.468750	1.0000	0	8.6	screen	A01 U=500 screen
+b63c29dbafa22e4b8f7e3e19ddd3ce2ffc02a83e	M22E	bsl_carry_fresh_slow	0.472222	0.604167	1.0000	0	9.1	screen	A08 U=500 screen
+b63c29dbafa22e4b8f7e3e19ddd3ce2ffc02a83e	M22E	bsl_carry_fresh_slow	0.375000	0.531250	1.0000	0	9.4	screen	A03 U=500 screen
+b63c29dbafa22e4b8f7e3e19ddd3ce2ffc02a83e	M22E	bsl_carry_fresh_soft_big	0.305556	0.479167	1.0000	0	9.2	screen	A01 U=500 screen
+b63c29dbafa22e4b8f7e3e19ddd3ce2ffc02a83e	M22E	bsl_carry_fresh_soft_big	0.208333	0.406250	1.0000	0	9.0	screen	A08 U=500 screen
+b63c29dbafa22e4b8f7e3e19ddd3ce2ffc02a83e	M22E	bsl_carry_fresh_soft_big	0.361111	0.520833	1.0000	0	9.5	screen	A03 U=500 screen
