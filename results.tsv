@@ -439,3 +439,15 @@ b1d6a8a	M11	Cep_lost_restart3	NA	NA	NA	1	NA	crash	third container restart ~01:14
 449e441	M12-S1	T2_shuffled_s1_fix	NA	NA	1.0000	1	1679	done	S1 fix T2 shuffled seed 1 U=19200 eta=0.5 (verdicts only in m12_verify --stage S1)
 449e441	M12-S1	T2_shuffled_s2_fix	NA	NA	1.0000	1	1687	done	S1 fix T2 shuffled seed 2 U=19200 eta=0.5 (verdicts only in m12_verify --stage S1)
 449e441	M12-S1	G1_after_fix	NA	NA	1.0000	3	3466	fail	G1 after fix (final) = fail: T1 fail ((ii) min 0.885/0.872; (i) 0.929/0.992 pass; (iii) -0.325/0.079 pass), T2 fail (kappa ratio min 0.748 at s2; s0 0.944, s1 0.946; m min 0.999 pass; validity pass); selected T2 g13 (beta 0.01 eta 0.5 nz 0 N2), T1 H8 g38 (0.1/0.05/0.999/N1), T1 H32 g19 (0.04/0.02/0.999/N2); T3 first-round pass; stop after G1, no S2
+41853b0	M20F	critical_A01	0.000000	0.250000	0.0000	1	85	discard	screen seed 0 U=500 nudge=0 std_floor=0 margin=0 settle=0.0 rejected=96 promote=False
+41853b0	M20F	critical_A03	0.000000	0.250000	0.0000	1	84	discard	screen seed 0 U=500 nudge=0 std_floor=0 margin=0 settle=0.0 rejected=96 promote=False
+41853b0	M20F	critical_A08	0.000000	0.250000	0.0000	1	89	discard	screen seed 0 U=500 nudge=0 std_floor=0 margin=0 settle=0.0 rejected=96 promote=False
+41853b0	M20F	divisive_A01	0.000000	0.250000	1.0000	1	22	discard	screen seed 0 U=500 nudge=0.0162106 std_floor=6.65603e-05 margin=-2.41424e-05 settle=1.0 rejected=0 promote=False
+41853b0	M20F	divisive_A03	0.000000	0.250000	1.0000	1	22	discard	screen seed 0 U=500 nudge=0.0178695 std_floor=7.30904e-05 margin=-3.92192e-05 settle=1.0 rejected=0 promote=False
+41853b0	M20F	divisive_A08	0.000000	0.250000	1.0000	1	19	discard	screen seed 0 U=500 nudge=0.00911273 std_floor=7.9417e-05 margin=-3.33506e-05 settle=1.0 rejected=0 promote=False
+41853b0	M20F	ei_homeo_A01	0.000000	0.250000	1.0000	1	53	discard	screen seed 0 U=500 nudge=0 std_floor=6.14254e-06 margin=-4.84977e-05 settle=1.0 rejected=0 promote=False
+41853b0	M20F	ei_homeo_A03	0.000000	0.250000	1.0000	1	33	discard	screen seed 0 U=500 nudge=0 std_floor=7.96882e-06 margin=-5.40384e-05 settle=1.0 rejected=0 promote=False
+41853b0	M20F	ei_homeo_A08	0.180556	0.385417	1.0000	1	30	discard	screen seed 0 U=500 nudge=0 std_floor=3.0585e-06 margin=-6.66274e-05 settle=1.0 rejected=0 promote=False
+41853b0	M20F	scaffold_A01	0.000000	0.250000	1.0000	1	30	discard	screen seed 0 U=500 nudge=0.0495161 std_floor=5.15653e-05 margin=-0.000337844 settle=1.0 rejected=0 promote=False
+41853b0	M20F	scaffold_A03	0.000000	0.250000	1.0000	1	34	discard	screen seed 0 U=500 nudge=0 std_floor=3.95618e-05 margin=-3.63922e-05 settle=1.0 rejected=0 promote=False
+41853b0	M20F	scaffold_A08	0.000000	0.250000	1.0000	1	34	discard	screen seed 0 U=500 nudge=0 std_floor=4.37827e-05 margin=-0.000154144 settle=1.0 rejected=0 promote=False

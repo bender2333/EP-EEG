@@ -1,5 +1,6 @@
 /runs/
 cache/
+mne_data/
 .venv/
 __pycache__/
 *.pyc
