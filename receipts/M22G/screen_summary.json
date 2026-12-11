@@ -1,0 +1,1 @@
+{"stage": "M22G", "finished": "2026-12-11T10:05:58Z", "raw_mean": 0.5625000000000001, "lap_mean": 0.7743055555555555, "raw_promote_screen": false, "lap_promote": true, "e_seal": {"method": "filename", "roots": ["/workspace/mne_data", "/agent/repos/EP-EEG/cache", "/agent/repos/EP-EEG/data"], "matches": []}}
