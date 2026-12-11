@@ -509,3 +509,9 @@ e8c4050	M25D	spatial_hier_learnable_front_per_lake_gain_A08_s0	0.2500	0.4375	1.0
 e8c4050	M25D	spatial_hier_learnable_front_sense_gain_A01_s0	0.2500	0.4375	1.0000	1	12	discard	M25D spatial_hier_learnable_front_sense_gain A01 s0 U=500 slope=0.3548 csp=0.5479 not promoted
 e8c4050	M25D	spatial_hier_learnable_front_sense_gain_A03_s0	0.5417	0.6562	1.0000	1	12	discard	M25D spatial_hier_learnable_front_sense_gain A03 s0 U=500 slope=0.3804 csp=0.6608 not promoted
 e8c4050	M25D	spatial_hier_learnable_front_sense_gain_A08_s0	0.1111	0.3333	1.0000	1	12	discard	M25D spatial_hier_learnable_front_sense_gain A08 s0 U=500 slope=0.3834 csp=0.4692 not promoted
+c1546c6	M26D	spatial_hier_learnable_front_per_lake_gain_carry_u1500_A01_s0	0.1250	0.3438	1.0000	1	37	discard	M26D spatial_hier_learnable_front_per_lake_gain_carry_u1500 A01 s0 U=1500 slope=0.3774 csp=0.3070 not promoted
+c1546c6	M26D	spatial_hier_learnable_front_per_lake_gain_carry_u1500_A03_s0	0.2500	0.4375	1.0000	1	37	discard	M26D spatial_hier_learnable_front_per_lake_gain_carry_u1500 A03 s0 U=1500 slope=0.3996 csp=0.4771 not promoted
+c1546c6	M26D	spatial_hier_learnable_front_per_lake_gain_carry_u1500_A08_s0	0.3333	0.5000	1.0000	1	38	discard	M26D spatial_hier_learnable_front_per_lake_gain_carry_u1500 A08 s0 U=1500 slope=0.3867 csp=0.3884 not promoted
+c1546c6	M26D	spatial_hier_learnable_front_per_lake_gain_rms2_A01_s0	0.3333	0.5000	1.0000	1	12	discard	M26D spatial_hier_learnable_front_per_lake_gain_rms2 A01 s0 U=500 slope=0.1838 csp=0.5107 not promoted
+c1546c6	M26D	spatial_hier_learnable_front_per_lake_gain_rms2_A03_s0	0.4722	0.6042	1.0000	1	12	discard	M26D spatial_hier_learnable_front_per_lake_gain_rms2 A03 s0 U=500 slope=0.2247 csp=0.6749 not promoted
+c1546c6	M26D	spatial_hier_learnable_front_per_lake_gain_rms2_A08_s0	0.0278	0.2708	1.0000	1	12	discard	M26D spatial_hier_learnable_front_per_lake_gain_rms2 A08 s0 U=500 slope=0.2120 csp=0.4596 not promoted
