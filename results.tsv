@@ -439,3 +439,18 @@ b1d6a8a	M11	Cep_lost_restart3	NA	NA	NA	1	NA	crash	third container restart ~01:14
 449e441	M12-S1	T2_shuffled_s1_fix	NA	NA	1.0000	1	1679	done	S1 fix T2 shuffled seed 1 U=19200 eta=0.5 (verdicts only in m12_verify --stage S1)
 449e441	M12-S1	T2_shuffled_s2_fix	NA	NA	1.0000	1	1687	done	S1 fix T2 shuffled seed 2 U=19200 eta=0.5 (verdicts only in m12_verify --stage S1)
 449e441	M12-S1	G1_after_fix	NA	NA	1.0000	3	3466	fail	G1 after fix (final) = fail: T1 fail ((ii) min 0.885/0.872; (i) 0.929/0.992 pass; (iii) -0.325/0.079 pass), T2 fail (kappa ratio min 0.748 at s2; s0 0.944, s1 0.946; m min 0.999 pass; validity pass); selected T2 g13 (beta 0.01 eta 0.5 nz 0 N2), T1 H8 g38 (0.1/0.05/0.999/N1), T1 H32 g19 (0.04/0.02/0.999/N2); T3 first-round pass; stop after G1, no S2
+e5690e925777d36afc76f2c5aa3d6ccae5bf9567	M20E	C	0.458333	0.593750	1.0000	0	147.1	keep	A08 U=500 screen
+e5690e925777d36afc76f2c5aa3d6ccae5bf9567	M20E	C	0.097222	0.322917	1.0000	0	148.5	keep	A03 U=500 screen
+e5690e925777d36afc76f2c5aa3d6ccae5bf9567	M20E	C	0.263889	0.447917	1.0000	0	149.4	keep	A01 U=500 screen
+e5690e925777d36afc76f2c5aa3d6ccae5bf9567	M20E	stiff_local	0.000000	0.250000	1.0000	0	145.9	discard	A01 U=500 screen
+e5690e925777d36afc76f2c5aa3d6ccae5bf9567	M20E	stiff_local	0.000000	0.250000	1.0000	0	149.0	discard	A03 U=500 screen
+e5690e925777d36afc76f2c5aa3d6ccae5bf9567	M20E	stiff_local	0.000000	0.250000	1.0000	0	148.6	discard	A08 U=500 screen
+e5690e925777d36afc76f2c5aa3d6ccae5bf9567	M20E	soft_front	0.277778	0.458333	1.0000	0	150.9	discard	A01 U=500 screen
+e5690e925777d36afc76f2c5aa3d6ccae5bf9567	M20E	soft_front	0.472222	0.604167	1.0000	0	149.3	discard	A08 U=500 screen
+e5690e925777d36afc76f2c5aa3d6ccae5bf9567	M20E	soft_front	0.152778	0.364583	1.0000	0	151.0	discard	A03 U=500 screen
+e5690e925777d36afc76f2c5aa3d6ccae5bf9567	M20E	carry0	0.000000	0.250000	1.0000	0	144.7	discard	A01 U=500 screen
+e5690e925777d36afc76f2c5aa3d6ccae5bf9567	M20E	carry0	0.000000	0.250000	1.0000	0	144.7	discard	A03 U=500 screen
+e5690e925777d36afc76f2c5aa3d6ccae5bf9567	M20E	carry0	0.194444	0.395833	1.0000	0	146.7	discard	A08 U=500 screen
+e5690e925777d36afc76f2c5aa3d6ccae5bf9567	M20E	carry	0.000000	0.250000	1.0000	0	140.9	discard	A01 U=500 screen
+e5690e925777d36afc76f2c5aa3d6ccae5bf9567	M20E	carry	0.055556	0.291667	1.0000	0	140.2	discard	A03 U=500 screen
+e5690e925777d36afc76f2c5aa3d6ccae5bf9567	M20E	carry	0.250000	0.437500	1.0000	0	140.0	discard	A08 U=500 screen
