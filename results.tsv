@@ -662,3 +662,9 @@ c7495ecb0c0f28fd03b5c03464064eb946116723	M27E	bsl_carry_logpower_4band_u500	0.59
 162fa9c	M29D	m27e_critical_period_row_norm_w_u1500_A01_s0	0.2778	0.4583	1.0000	1	72	discard	M29D m27e_critical_period_row_norm_w_u1500 A01 s0 U=1500 csp=0.0379 frob=1.0000 not promoted
 162fa9c	M29D	m27e_critical_period_row_norm_w_u1500_A03_s0	0.3333	0.5000	1.0000	1	73	discard	M29D m27e_critical_period_row_norm_w_u1500 A03 s0 U=1500 csp=0.0889 frob=1.0000 not promoted
 162fa9c	M29D	m27e_critical_period_row_norm_w_u1500_A08_s0	0.4167	0.5625	1.0000	1	72	discard	M29D m27e_critical_period_row_norm_w_u1500 A08 s0 U=1500 csp=0.1026 frob=1.0000 not promoted
+6777c06	M30D	m28d_cp_t250_u1500_A01_s0	0.4444	0.5833	1.0000	1	70	discard	M30D m28d_cp_t250_u1500 A01 s0 freeze=250 csp=0.2389 not promoted
+6777c06	M30D	m28d_cp_t250_u1500_A03_s0	0.5417	0.6562	1.0000	1	70	discard	M30D m28d_cp_t250_u1500 A03 s0 freeze=250 csp=0.3979 not promoted
+6777c06	M30D	m28d_cp_t250_u1500_A08_s0	0.6111	0.7083	1.0000	1	70	discard	M30D m28d_cp_t250_u1500 A08 s0 freeze=250 csp=0.2458 not promoted
+6777c06	M30D	m28e_4band_cp_u1500_A01_s0	0.4722	0.6042	1.0000	1	127	discard	M30D m28e_4band_cp_u1500 A01 s0 freeze=500 csp=0.2954 not promoted
+6777c06	M30D	m28e_4band_cp_u1500_A03_s0	0.5278	0.6458	1.0000	1	128	discard	M30D m28e_4band_cp_u1500 A03 s0 freeze=500 csp=0.5462 not promoted
+6777c06	M30D	m28e_4band_cp_u1500_A08_s0	0.6111	0.7083	1.0000	1	128	discard	M30D m28e_4band_cp_u1500 A08 s0 freeze=500 csp=0.3328 not promoted

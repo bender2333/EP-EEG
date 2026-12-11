@@ -270,7 +270,8 @@ def _front_rel(g):
     return float(np.linalg.norm(g["W"] - g["W0"]) / (np.linalg.norm(g["W0"]) + 1e-12))
 
 
-def train(g, mu, beta, y, subject, U, outlet, log=print, checkpoint=None):
+def train(g, mu, beta, y, subject, U, outlet, log=print, checkpoint=None, freeze_at=None,
+         checkpoint_at=(500, 1000, 1500)):
     rng = np.random.default_rng(24000 + 100 * int(subject) + int(g["seed"]))
     n_rows = mu.shape[0] * mu.shape[1]
     nb = max(1, n_rows // D.BATCH)
@@ -283,8 +284,10 @@ def train(g, mu, beta, y, subject, U, outlet, log=print, checkpoint=None):
     src0 = flat_features(g, mu, beta)
     diag0 = D.diagnose(g, src0[take], y_flat[take])
     cache = np.zeros((n_rows, len(g["big"].ravel())))
+    freeze_at = FREEZE_AT if freeze_at is None else int(freeze_at)
+    checkpoint_at = {int(v) for v in checkpoint_at}
     for u in range(U):
-        phase2 = u >= FREEZE_AT
+        phase2 = u >= freeze_at
         if u % nb == 0:
             feat = flat_features(g, mu, beta)
             fresh = F.refresh_cache(g, feat)
@@ -313,14 +316,14 @@ def train(g, mu, beta, y, subject, U, outlet, log=print, checkpoint=None):
             if phase2 and "sense_frozen" in g:
                 _restore_frozen(g)
         slow.append(time.time() - ts)
-        if u + 1 == FREEZE_AT and "W_frozen" not in g:
+        if u + 1 == freeze_at and "W_frozen" not in g:
             _freeze(g)
         if u + 1 == 20:
             med = float(np.median(slow))
             if med > CRASH_S or refused > 10:
                 log(f"crash-stop u=20 median_step={med:.3f}s refused={refused}")
                 break
-        if checkpoint is not None and (u + 1) in (500, 1000, 1500) and len(slow) == u + 1:
+        if checkpoint is not None and (u + 1) in checkpoint_at and len(slow) == u + 1:
             marks.append(checkpoint(u + 1))
             log(f"checkpoint u={u + 1} acc={marks[-1].get('acc')}")
         if (u + 1) % 250 == 0 or u + 1 == U:
