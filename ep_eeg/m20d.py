@@ -565,10 +565,12 @@ def evaluate_split(g, sources, y, ytr):
     sc.update(_margin_stats(pooled))
     sc["confusion"] = confusion_matrix(y, pred, labels=[0, 1, 2, 3]).tolist()
     sc["pred"] = pred.tolist()
+    n_small = int(np.asarray(g["small"]).size)
+    n_big = int(np.asarray(g["big"]).size)
     feats = {
         "source": trial_mean(A[:, :g["ns"]].reshape(n, M.N_SUB, g["ns"]), ok),
-        "small": trial_mean(A[:, g["small"].ravel()].reshape(n, M.N_SUB, N_LAKES * N_SMALL), ok),
-        "big": trial_mean(A[:, g["big"].ravel()].reshape(n, M.N_SUB, N_BIG), ok),
+        "small": trial_mean(A[:, g["small"].ravel()].reshape(n, M.N_SUB, n_small), ok),
+        "big": trial_mean(A[:, g["big"].ravel()].reshape(n, M.N_SUB, n_big), ok),
     }
     feats["small_big"] = np.concatenate([feats["small"], feats["big"]], axis=1)
     return sc, feats, ok
