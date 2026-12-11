@@ -41,7 +41,8 @@ def _csp_filters(seg, y, n_components):
     if n % 2:
         n -= 1
     csp = CSP(n_components=n, log=True).fit(seg, y)
-    return np.asarray(csp.filters_, float)
+    # filters_ is the full channel matrix; transform keeps the first n_components rows.
+    return np.asarray(csp.filters_, float)[:n]
 
 
 def _project(seg, filters):
@@ -109,7 +110,7 @@ def one_subject(subject):
                 for feat in cols_tr[0]:
                     ftr = np.hstack([c[feat] for c in cols_tr])
                     fte = np.hstack([c[feat] for c in cols_te])
-                    block[feat] = _score(ftr, ytr, fte, yte)
+                    block[feat] = _score(ftr, fte, ytr, yte)
                 reps[bank][kind] = block
             except Exception as exc:
                 reps[bank][kind] = {"error": f"{type(exc).__name__}: {exc}"}
@@ -161,12 +162,12 @@ def main(argv=None):
         rec["e_seal"] = seal
         write_receipt(path, rec)
         mi = rec["fbcsp_mi8"]
-        wide = rec["reps"]["wide"]["car"]["sub_pow"]["acc_val"]
-        fb = rec["reps"]["fb8"]["csp4"]["trial_log"]["acc_val"]
         ref = {1: FBCSP3[0], 3: FBCSP3[1], 8: FBCSP3[2]}
         if subject in ref and abs(mi["acc"] - ref[subject]) > 1e-9:
             raise RuntimeError(f"A{subject:02d} FBCSP {mi['acc']} != published {ref[subject]}")
-        print(f"A{subject:02d} fbcsp {mi['acc']:.6f} wide-car-subpow {wide:.6f} fb8-csp4-log {fb:.6f}", flush=True)
+        wide = rec["reps"]["wide"]["car"].get("sub_pow", {}).get("acc_val")
+        fb = rec["reps"]["fb8"]["csp4"].get("trial_log", {}).get("acc_val")
+        print(f"A{subject:02d} fbcsp {mi['acc']:.6f} wide-car-subpow {wide} fb8-csp4-log {fb}", flush=True)
         rows.append(rec)
     if rows:
         summary = {"stage": "M19C", "block": "ceiling", "subjects": [r["subject"] for r in rows],
