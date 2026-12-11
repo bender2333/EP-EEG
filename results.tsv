@@ -460,3 +460,9 @@ b1d6a8a	M11	Cep_lost_restart3	NA	NA	NA	1	NA	crash	third container restart ~01:14
 2177246	M21F	dale_readout_setpoint_A01	0.000000	0.250000	1.0000	1	18	discard	screen seed 0 U=500 nudge=NA readout_std=9.99553e-05 margin=-2.98439e-06 settle=1.0 rejected=0 promote=False
 2177246	M21F	dale_readout_setpoint_A03	0.000000	0.250000	1.0000	1	19	discard	screen seed 0 U=500 nudge=0.0562714 readout_std=0.000121295 margin=-1.43026e-05 settle=1.0 rejected=0 promote=False
 2177246	M21F	dale_readout_setpoint_A08	0.000000	0.250000	1.0000	1	18	discard	screen seed 0 U=500 nudge=0.0811196 readout_std=0.000106064 margin=-6.53198e-06 settle=1.0 rejected=0 promote=False
+dd27f49	M22F	dale_intrinsic_homeostasis_A01	0.000000	0.250000	1.0000	1	9	discard	screen seed 0 U=500 nudge=0.102814 readout_mean=-0.0956268 readout_std=0.000122857 margin=-0.000105829 settle=1.0 rejected=0 promote=False
+dd27f49	M22F	dale_intrinsic_homeostasis_A03	-0.041667	0.218750	1.0000	1	9	discard	screen seed 0 U=500 nudge=0.109596 readout_mean=-0.0956734 readout_std=0.000151884 margin=-7.97729e-05 settle=1.0 rejected=0 promote=False
+dd27f49	M22F	dale_intrinsic_homeostasis_A08	0.000000	0.250000	1.0000	1	9	discard	screen seed 0 U=500 nudge=0.0933798 readout_mean=-0.0956455 readout_std=0.000132329 margin=-0.000114152 settle=1.0 rejected=0 promote=False
+dd27f49	M22F	dale_shared_bias_op_A01	0.000000	0.250000	1.0000	1	9	discard	screen seed 0 U=500 nudge=0.161396 readout_mean=-0.0934881 readout_std=0.00015741 margin=-0.000292302 settle=1.0 rejected=0 promote=False
+dd27f49	M22F	dale_shared_bias_op_A03	0.000000	0.250000	1.0000	1	9	discard	screen seed 0 U=500 nudge=0.105528 readout_mean=-0.0935295 readout_std=0.000196575 margin=-0.000296555 settle=1.0 rejected=0 promote=False
+dd27f49	M22F	dale_shared_bias_op_A08	0.000000	0.250000	1.0000	1	9	discard	screen seed 0 U=500 nudge=0.126913 readout_mean=-0.0935296 readout_std=0.000168373 margin=-0.000301886 settle=1.0 rejected=0 promote=False
