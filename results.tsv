@@ -758,3 +758,5 @@ b393fe95fa4317afeaa2616c965b5ea0b93e82c5	M20C	m27e_8band_car_logpower_u1500	0.59
 7b70198a6520f8e7922a3d56ede4bfb55402f093	M21C	m21c_csp_8band_extremal_pairs_causal_ema	0.708333	0.781250	1.0000	2	52.3	confirm	A08 U=1500 confirm
 7b70198a6520f8e7922a3d56ede4bfb55402f093	M21C	m21c_csp_8band_extremal_pairs	0.638889	0.729167	1.0000	2	51.2	confirm	A09 U=1500 confirm
 7b70198a6520f8e7922a3d56ede4bfb55402f093	M21C	m21c_csp_8band_extremal_pairs_causal_ema	0.638889	0.729167	1.0000	2	51.6	confirm	A09 U=1500 confirm
+eb11960	M24G	m24g_physiological_mi_window_m21c	0.5740740740740741	0.6805555555555556	1.0000	3	881.080637216568	discard	9-subject 3-seed mean 0.6805555555555556; sign test vs M21C p=1.0; not crowned
+eb11960	M24G	m24g_phasic_tonic_dual_pathway_m21c	0.5848765432098765	0.6886574074074074	1.0000	3	1390.592918395996	discard	point estimate 0.6886574074074074 vs M21C 0.6782407407407408; sign test p=0.5078125; not crowned
