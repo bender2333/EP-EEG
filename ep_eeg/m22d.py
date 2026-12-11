@@ -165,7 +165,7 @@ def pack(data, arm):
     return out
 
 
-def train(g, packed, subject, seed, U, log=print):
+def train(g, packed, subject, seed, U, log=print, crash_s=2.0):
     X, y = D._flat(packed, "train")
     rng = np.random.default_rng(24000 + 100 * int(subject) + int(seed))
     nb = max(1, len(X) // D.BATCH)
@@ -192,7 +192,7 @@ def train(g, packed, subject, seed, U, log=print):
         slow.append(time.time() - ts)
         if u + 1 == 20:
             med = float(np.median(slow))
-            if med > 2.0 or refused > 10:
+            if med > crash_s or refused > 10:
                 log(f"crash-stop u=20 median_step={med:.3f}s refused={refused}")
                 break
         if (u + 1) % 250 == 0 or u + 1 == U:
