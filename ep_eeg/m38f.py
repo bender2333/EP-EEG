@@ -280,7 +280,7 @@ def load_physionet():
     if not CACHE.is_file():
         import fcntl
         CACHE.parent.mkdir(parents=True, exist_ok=True)
-        lock = (OUT / "physionet.lock").open("a")
+        lock = (CACHE.parent / "M38F_physionet.lock").open("a")
         fcntl.flock(lock.fileno(), fcntl.LOCK_EX)
         try:
             if not CACHE.is_file():
