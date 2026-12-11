@@ -164,9 +164,26 @@ def run_job(subject, arm, seed, U=U):
     rec["wall_s"] = time.time() - t0
     path = OUT / "confirm" / f"{arm}_A{subject:02d}_s{seed}_U{U}.json"
     write_receipt(path, rec)
+    _ledger(rec)
     acc = None if "test" not in rec else rec["test"]["acc"]
     log(f"DONE acc={acc}")
     return rec
+
+
+def _ledger(rec):
+    path = D.ROOT / "results.tsv"
+    test = rec.get("test") or {}
+    ok = (not rec.get("crashed") and rec.get("certified_end") and rec.get("symmetry_gap") == 0.0
+          and float(rec.get("row_mass_init", 9.0)) <= RHO_CAP + 1e-8
+          and (rec.get("test") or {}).get("settle_rate", 0) >= 0.98
+          and rec["train"].get("refused", 0) / max(int(rec["train"].get("updates", 1)), 1) <= 0.02)
+    status = "confirm" if ok else "crash"
+    row = (f"{rec.get('env', {}).get('commit', 'unknown')}\tM21A\t{rec['arm']}\t"
+           f"{test.get('kappa', float('nan')):.6f}\t{test.get('acc', float('nan')):.6f}\t"
+           f"{test.get('settle_rate', float('nan')):.4f}\t{rec['seed']}\t{rec.get('wall_s', float('nan')):.1f}\t"
+           f"{status}\tA{rec['subject']:02d} U={rec['U']}\n")
+    with path.open("a") as f:
+        f.write(row)
 
 
 def _accs(arm, seed):
