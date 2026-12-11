@@ -509,3 +509,9 @@ e8c4050	M25D	spatial_hier_learnable_front_per_lake_gain_A08_s0	0.2500	0.4375	1.0
 e8c4050	M25D	spatial_hier_learnable_front_sense_gain_A01_s0	0.2500	0.4375	1.0000	1	12	discard	M25D spatial_hier_learnable_front_sense_gain A01 s0 U=500 slope=0.3548 csp=0.5479 not promoted
 e8c4050	M25D	spatial_hier_learnable_front_sense_gain_A03_s0	0.5417	0.6562	1.0000	1	12	discard	M25D spatial_hier_learnable_front_sense_gain A03 s0 U=500 slope=0.3804 csp=0.6608 not promoted
 e8c4050	M25D	spatial_hier_learnable_front_sense_gain_A08_s0	0.1111	0.3333	1.0000	1	12	discard	M25D spatial_hier_learnable_front_sense_gain A08 s0 U=500 slope=0.3834 csp=0.4692 not promoted
+9b2b287	M27D	spatial_hier_learnable_front_per_lake_gain_critical_period_A01_s0	0.4861	0.6146	1.0000	1	26	keep	M27D spatial_hier_learnable_front_per_lake_gain_critical_period A01 s0 U=1500 slope=0.3748 csp=0.5184 big=0.7396
+9b2b287	M27D	spatial_hier_learnable_front_per_lake_gain_critical_period_A03_s0	0.4444	0.5833	1.0000	1	25	keep	M27D spatial_hier_learnable_front_per_lake_gain_critical_period A03 s0 U=1500 slope=0.3886 csp=0.6051 big=0.5521
+9b2b287	M27D	spatial_hier_learnable_front_per_lake_gain_critical_period_A08_s0	0.4444	0.5833	1.0000	1	26	keep	M27D spatial_hier_learnable_front_per_lake_gain_critical_period A08 s0 U=1500 slope=0.3848 csp=0.4590 big=0.6562
+9b2b287	M27D	spatial_hier_learnable_front_per_lake_gain_out4x_A01_s0	0.3056	0.4792	1.0000	1	12	discard	M27D spatial_hier_learnable_front_per_lake_gain_out4x A01 s0 U=500 slope=0.3754 csp=0.3892 big=0.7396
+9b2b287	M27D	spatial_hier_learnable_front_per_lake_gain_out4x_A03_s0	0.3611	0.5208	1.0000	1	12	discard	M27D spatial_hier_learnable_front_per_lake_gain_out4x A03 s0 U=500 slope=0.3982 csp=0.6419 big=0.5417
+9b2b287	M27D	spatial_hier_learnable_front_per_lake_gain_out4x_A08_s0	0.2083	0.4062	1.0000	1	12	discard	M27D spatial_hier_learnable_front_per_lake_gain_out4x A08 s0 U=500 slope=0.3901 csp=0.4107 big=0.6042
