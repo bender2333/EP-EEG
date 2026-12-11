@@ -246,7 +246,9 @@ def valid_score(rec):
     updates = max(int(rec.get("train", {}).get("updates", 1)), 1)
     if rec.get("train", {}).get("refused", 0) / updates > 0.02:
         return False
-    if rec["arm"] == ARM_U1500 and int(rec["subject"]) in REPRO_U500 and not rec.get("repro_ok", False):
+    # The three published targets are the seed-0 screen. Other seeds are not compared to them.
+    if (rec["arm"] == ARM_U1500 and int(rec.get("seed", 0)) == 0
+            and int(rec["subject"]) in REPRO_U500 and not rec.get("repro_ok", False)):
         return False
     return True
 
@@ -273,7 +275,7 @@ def run_job(subject, arm, seed, U, kind="screen"):
     wpath = OUT / "weights" / f"{arm}_A{subject:02d}_s{seed}_U{U}.npz"
     D.save_weights(g, wpath)
     repro_ok = True
-    if arm == ARM_U1500 and int(subject) in REPRO_U500:
+    if arm == ARM_U1500 and int(seed) == 0 and int(subject) in REPRO_U500:
         got = {row["u"]: row["acc"] for row in tr["checkpoints"]}
         repro_ok = 500 in got and abs(got[500] - REPRO_U500[int(subject)]) <= 1e-9
     rec = {
