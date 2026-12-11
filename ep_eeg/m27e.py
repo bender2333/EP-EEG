@@ -163,7 +163,7 @@ def _checkpoint(g, packed, subject, u):
     return row
 
 
-def train_long(g, packed, subject, seed, U, log=print, checkpoints=()):
+def train_long(g, packed, subject, seed, U, log=print, checkpoints=(), checkpoint_fn=None):
     """Same updates as m22e.train, plus validation checkpoints that do not change weights."""
     from cadence.learning import LearningPhaseError
     X, y = D._flat(packed, "train")
@@ -183,6 +183,7 @@ def train_long(g, packed, subject, seed, U, log=print, checkpoints=()):
         diag0, ratio0 = {"error": str(exc)}, None
     cache = np.zeros((len(X), len(g["big"].ravel())))
     want = set(int(v) for v in checkpoints)
+    mark = _checkpoint if checkpoint_fn is None else checkpoint_fn
     for u in range(U):
         if u % nb == 0:
             fresh = F.refresh_cache(g, X)
@@ -214,7 +215,7 @@ def train_long(g, packed, subject, seed, U, log=print, checkpoints=()):
             log(f"u={u + 1} refused={refused} refresh_fail={refresh_failures} "
                 f"med_step={float(np.median(slow)):.3f}s t={time.time() - t0:.0f}")
         if (u + 1) in want and len(slow) == u + 1:
-            marks.append(_checkpoint(g, packed, subject, u + 1))
+            marks.append(mark(g, packed, subject, u + 1))
             log(f"checkpoint u={u + 1} acc={marks[-1]['acc']}")
     diag1, ratio1 = (None, None)
     if slow and len(slow) == U:
