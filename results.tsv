@@ -439,3 +439,7 @@ b1d6a8a	M11	Cep_lost_restart3	NA	NA	NA	1	NA	crash	third container restart ~01:14
 449e441	M12-S1	T2_shuffled_s1_fix	NA	NA	1.0000	1	1679	done	S1 fix T2 shuffled seed 1 U=19200 eta=0.5 (verdicts only in m12_verify --stage S1)
 449e441	M12-S1	T2_shuffled_s2_fix	NA	NA	1.0000	1	1687	done	S1 fix T2 shuffled seed 2 U=19200 eta=0.5 (verdicts only in m12_verify --stage S1)
 449e441	M12-S1	G1_after_fix	NA	NA	1.0000	3	3466	fail	G1 after fix (final) = fail: T1 fail ((ii) min 0.885/0.872; (i) 0.929/0.992 pass; (iii) -0.325/0.079 pass), T2 fail (kappa ratio min 0.748 at s2; s0 0.944, s1 0.946; m min 0.999 pass; validity pass); selected T2 g13 (beta 0.01 eta 0.5 nz 0 N2), T1 H8 g38 (0.1/0.05/0.999/N1), T1 H32 g19 (0.04/0.02/0.999/N2); T3 first-round pass; stop after G1, no S2
+bf999f3	M20G	structural	NA	NA	1.0000	1	0	keep	A01/A03/A08 structural resolvent; all five preregistered sentences held; no EEG in the verdict
+bf999f3	M20G	star	NA	NA	1.0000	1	0	discard	credit passed (epsilon 0.738) but T-val forward rms ~3e-6 and LDA ~0.24; separation gate failed, not trained
+bf999f3	M20G	big_small	0.2021604938271605	0.4016203703703704	1.0000	1	533.4684238433838	discard	nine-subject T-val U=200 seed 0; credit passed; accuracy below published arm C 0.416; nine-subject margin mean negative; not reset because the stage product is the resolvent
+bf999f3	M20G	big_critical	0.20061728395061726	0.40046296296296297	1.0000	1	528.3761551380157	discard	same protocol as big_small; delta only 1.498x big_small; nine-subject accuracy 0.4005; exploratory paired p=0.89
