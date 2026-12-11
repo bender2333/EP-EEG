@@ -5,7 +5,10 @@ sessions only. Runs 4-5 of the target subject are not used to choose gamma,
 beta, or a covariance.
 """
 from __future__ import annotations
-import argparse, hashlib, json, time
+import argparse, hashlib, json, os, time
+
+for _k in ("OMP_NUM_THREADS", "MKL_NUM_THREADS", "OPENBLAS_NUM_THREADS", "NUMBA_NUM_THREADS"):
+    os.environ.setdefault(_k, "1")
 
 import numpy as np
 
