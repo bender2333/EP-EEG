@@ -15,7 +15,7 @@ from eval import preprocess as P
 
 
 def _runs_T(subject):
-    sess, _ = load_t_session(subject, path="/workspace/mne_data")
+    sess, _ = load_t_session(subject, path=os.environ["MNE_DATA"])
     runs = [P.run_arrays(sess["0train"][str(i)]) for i in range(6)]
     return runs
 
