@@ -1,0 +1,47 @@
+{
+  "baseline": 0.701388888888889,
+  "line": 0.716388888888889,
+  "promote": [
+    "m32f_causal_tonic_adaptation_m28e_u1500"
+  ],
+  "arms": {
+    "m32f_band_lake_divnorm_m28e_u1500": {
+      "ready": true,
+      "mean": 0.6770833333333334,
+      "promote": false,
+      "details": [
+        {
+          "subject": 1,
+          "acc": 0.6145833333333334
+        },
+        {
+          "subject": 3,
+          "acc": 0.6770833333333334
+        },
+        {
+          "subject": 8,
+          "acc": 0.7395833333333334
+        }
+      ]
+    },
+    "m32f_causal_tonic_adaptation_m28e_u1500": {
+      "ready": true,
+      "mean": 0.7326388888888888,
+      "promote": true,
+      "details": [
+        {
+          "subject": 1,
+          "acc": 0.65625
+        },
+        {
+          "subject": 3,
+          "acc": 0.75
+        },
+        {
+          "subject": 8,
+          "acc": 0.7916666666666666
+        }
+      ]
+    }
+  }
+}
