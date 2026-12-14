@@ -115,7 +115,8 @@ def scale_x(scaler, x):
 def run(args):
     import mne
     import torch
-    from pytorch_lightning import Trainer
+    from pytorch_lightning import Callback, Trainer
+    from pytorch_lightning.callbacks import ModelCheckpoint
 
     upstream = args.upstream.resolve(strict=True)
     if git_sha(upstream) != UPSTREAM:
@@ -155,13 +156,29 @@ def run(args):
     print(f"{label}: input {x.shape}; epochs {epochs}; params {n_parameters}; T only loaded", flush=True)
     if n_parameters != EXPECTED_PARAMS[args.model]:
         raise RuntimeError(f"Model size differs from the archived benchmark: {n_parameters}")
+    class Progress(Callback):
+        def on_train_epoch_end(self, trainer, model):
+            epoch = trainer.current_epoch + 1
+            if epoch == 1 or epoch % 25 == 0 or epoch == epochs:
+                print(f"{label}: epoch {epoch}/{epochs}, this process {time.monotonic()-started:.1f}s", flush=True)
+
+    recovery = args.output / f"{label}.recovery"
+    callbacks = [Progress()]
+    if args.mode != "smoke":
+        callbacks.append(ModelCheckpoint(
+            dirpath=recovery, save_last=True, save_top_k=0, every_n_epochs=100,
+            save_on_train_epoch_end=True,
+        ))
     trainer = Trainer(
         accelerator="gpu" if torch.cuda.is_available() else "cpu", devices=1,
-        max_epochs=epochs, logger=False, enable_checkpointing=False, enable_model_summary=False,
+        max_epochs=epochs, logger=False, enable_checkpointing=(args.mode != "smoke"),
+        callbacks=callbacks, enable_model_summary=False,
         limit_val_batches=0, num_sanity_val_steps=0, enable_progress_bar=False,
     )
     started = time.monotonic()
-    trainer.fit(model, train_dataloaders=loader_train)
+    resume_from = recovery / "last.ckpt"
+    resumed = args.resume and resume_from.is_file()
+    trainer.fit(model, train_dataloaders=loader_train, ckpt_path=str(resume_from) if resumed else None)
     fit_sec = time.monotonic() - started
     checkpoint = args.output / f"{label}.ckpt"
     trainer.save_checkpoint(checkpoint)
@@ -174,6 +191,7 @@ def run(args):
         "config_file_sha256": sha256(archived), "research_commit": git_sha(Path(__file__).resolve().parents[2]),
         "torch": str(torch.__version__), "device": str(trainer.strategy.root_device), "threads": args.threads,
         "preprocessing": pp, "model_kwargs": params, "parameters": n_parameters, "epochs": epochs,
+        "resumed_from_intermediate_checkpoint": resumed,
         "train_shape": list(x.shape), "test_shape": list(test_x.shape), "fit_seconds": fit_sec,
         "train_split": "T runs " + ",".join(map(str, train_runs)),
         "test_split": epath.stem[-1] + " runs " + ",".join(map(str, test_runs)),
@@ -196,5 +214,6 @@ if __name__ == "__main__":
     p.add_argument("--subject", type=int, choices=range(1, 10), required=True)
     p.add_argument("--seed", type=int, choices=range(5), required=True)
     p.add_argument("--mode", choices=("smoke", "archived", "matched"), default="smoke")
+    p.add_argument("--resume", action="store_true", help="Recover an incomplete fit; report that RNG replay is not guaranteed")
     p.add_argument("--threads", type=int, default=2)
     run(p.parse_args())
