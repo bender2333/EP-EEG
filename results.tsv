@@ -974,3 +974,5 @@ b59c90bb78f2065b561c5f8144e266a26a11dad1	M36E	m36e_dual_car_laplacian_shrinkage_
 2b5153fe312c466ce5ad635d5462b6e6941a3cb2	M38E	m38e_physionet_pretrain_iv2a_u1500	0.777778	0.833333	1.0000	0	98.1	discard	A09 U=1500 confirm
 2b5153fe312c466ce5ad635d5462b6e6941a3cb2	M38E	m38e_physionet_pretrain_iv2a_u1500	0.736111	0.802083	1.0000	1	98.0	discard	A09 U=1500 confirm
 2b5153fe312c466ce5ad635d5462b6e6941a3cb2	M38E	m38e_physionet_pretrain_iv2a_u1500	0.722222	0.791667	1.0000	2	98.3	discard	A09 U=1500 confirm
+1421631	HopEP	Mean	0.213477	0.410108	1	3	4.09	pilot	G1 Track2 normalized gain=0.0 trial-level fixed points T only
+1421631	HopEP	Hopfield	0.216049	0.412037	1	3	7.82	pilot	G1 Track2 normalized gain=0.6000000000000001 trial-level fixed points T only
