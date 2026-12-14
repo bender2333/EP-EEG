@@ -11,6 +11,7 @@ SUBJECTS=${SUBJECTS_FILTER:-"1 2 3 4 5 6 7 8 9"}
 SEEDS=${SEEDS_FILTER:-"0 1 2 3 4"}
 THREADS=${THREADS:-2}
 WORKERS=${WORKERS:-3}
+MODELS=${MODELS_FILTER:-"ATCNet TCFormer"}
 export PYTHON UPSTREAM DATA OUTPUT MODE THREADS bench
 mkdir -p "$OUTPUT"
 printf '%s\n' "$SUBJECTS" "$SEEDS" > "$OUTPUT/grid-${MODE}.txt"
@@ -19,7 +20,7 @@ while read -r subj seed model; do
 done < <(
   for s in $SEEDS; do
     for n in $SUBJECTS; do
-      for m in ATCNet TCFormer; do
+      for m in $MODELS; do
         printf '%s %s %s\n' "$n" "$s" "$m"
       done
     done

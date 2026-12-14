@@ -55,3 +55,14 @@ separate arm. Fix implementation details on T before freezing any E run.
 
 No data, model binaries, training logs or credentials are committed by these
 commands. Keep generated artifacts outside the repository.
+
+Summarize only fully completed subject/seed grids:
+
+```bash
+"$PYTHON" -B benchmarks/iv2a/summarize.py "$OUTPUT" --mode archived
+# Match both windows without rerunning TCFormer: its archived window and
+# matched window are exactly the same. Run only ATCNet in this second sweep.
+MODE=matched MODELS_FILTER=ATCNet bash benchmarks/iv2a/sweep.sh
+"$PYTHON" -B benchmarks/iv2a/summarize.py "$OUTPUT" --mode matched \
+  --reuse-archived-tcformer --require-complete
+```
