@@ -12,8 +12,10 @@ Measured on original BCI Competition IV-2a EEG. Each completed fit used 1,000 ep
 | A06 | 0 | 72.92% / 0.6389 | 70.83% / 0.6111 |
 | A07 | 0 | 94.10% / 0.9213 | 92.36% / 0.8981 |
 | A08 | 0 | 85.07% / 0.8009 | 88.19% / 0.8426 |
-| A09 | 0 | 86.46% / 0.8194 | pending |
+| A09 | 0 | 86.46% / 0.8194 | 89.24% / 0.8565 |
 
-**Nineteen of 90 archived-configuration runs are complete (ATCNet 11/45; TCFormer 8/45).** The completed paired subjects do not establish a model ranking, and archived input windows are model-specific (ATCNet −0.5 s; TCFormer 0.0 s). Do not average this incomplete matrix as an overall benchmark. This is not the harmonized three-way comparison.
+**Twenty-one of 90 archived-configuration runs are complete (ATCNet 11/45; TCFormer 10/45).** The completed paired subjects do not establish a model ranking, and archived input windows are model-specific (ATCNet −0.5 s; TCFormer 0.0 s). Do not average this incomplete matrix as an overall benchmark. This is not the harmonized three-way comparison.
 
 Verified fit durations on this CPU: ATCNet ~45–48 min per fit; TCFormer ~3 h 19–23 min per fit. The initial runner source SHA-256 is `a157579b29fea7209154e67ae051acbc2fab5339bf530c6611036ec62c4e0ce7` (cloud worktree commit `f8afd9b`); receipt research revisions record cloud worktree HEAD at completion.
+
+**Seed 0, all nine participants:** ATCNet 83.68% / 0.7824; TCFormer 83.49% / 0.7798. These are nine-participant macro averages for one seed, not five-seed final values. Each model uses its own archived input window.
