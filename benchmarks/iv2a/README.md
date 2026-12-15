@@ -66,3 +66,7 @@ MODE=matched MODELS_FILTER=ATCNet bash benchmarks/iv2a/sweep.sh
 "$PYTHON" -B benchmarks/iv2a/summarize.py "$OUTPUT" --mode matched \
   --reuse-archived-tcformer --require-complete
 ```
+
+## Checkpoint recovery
+
+`benchmarks/iv2a/snapshot_training.py` builds a checksummed archive of unfinished model and optimizer states, not EEG samples. Run it from the study workspace containing `full-receipts/` and `TCFormer/`, with the experiment commit as its argument. Keep archives private. After restoring published completed receipts, and only while the queue is stopped and the archive-run lock is held, run `restore_training.py ARCHIVE OUTPUT`. It validates all checkpoints, skips completed jobs and skips newer local checkpoints. Then launch the guarded resume queue. Do not commit archives or weights.
