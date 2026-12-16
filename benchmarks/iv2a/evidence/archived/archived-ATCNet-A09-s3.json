@@ -1,0 +1,95 @@
+{
+  "model": "ATCNet",
+  "variant": "archived",
+  "subject": 9,
+  "seed": 3,
+  "official_upstream_commit": "701a361640708ef1cc07cf22660d47edc6d9bf3c",
+  "archived_config": "results/ATCNet/2a/aug-False/ATCNet_bcic2a_seed-3_z-scale-meth2_aug-False_GPU1_20250709_1222/config.yaml",
+  "config_file_sha256": "4fcb978692ddd375a9f2daf7a85a04f7f85feddfac86210fa613b2ec28591785",
+  "research_commit": "ef8ac3df50c6fd65017cbd5f3d8f2fba208832df",
+  "torch": "2.7.1+cpu",
+  "device": "cpu",
+  "threads": 2,
+  "preprocessing": {
+    "batch_size": 64,
+    "high_cut": null,
+    "interaug": false,
+    "low_cut": null,
+    "sfreq": 250,
+    "start": -0.5,
+    "stop": 0.0,
+    "z_scale": true
+  },
+  "model_kwargs": {
+    "D": 2,
+    "F1": 16,
+    "beta_1": 0.5,
+    "d_model": 32,
+    "dropout_attn": 0.5,
+    "dropout_conv": 0.3,
+    "dropout_tcn": 0.3,
+    "kernel_length_conv": 64,
+    "kernel_length_tcn": 4,
+    "key_dim": 8,
+    "lr": 0.0009,
+    "n_head": 2,
+    "n_windows": 5,
+    "optimizer": "adam",
+    "pool_length": 8,
+    "scheduler": true,
+    "tcn_depth": 2,
+    "warmup_epochs": 20,
+    "warmup_epochs_loso": 3,
+    "weight_decay": 0.001,
+    "n_channels": 22,
+    "n_classes": 4
+  },
+  "parameters": 113732,
+  "epochs": 1000,
+  "resumed_from_intermediate_checkpoint": false,
+  "train_shape": [
+    288,
+    22,
+    1125
+  ],
+  "test_shape": [
+    288,
+    22,
+    1125
+  ],
+  "fit_seconds": 2538.8176926529995,
+  "train_split": "T runs 0,1,2,3,4,5",
+  "test_split": "E runs 0,1,2,3,4,5",
+  "train_data_sha256": "b28d8a262c779c8cad9cc80ee6aa9c5691cfa6617c03befe490a090347ebd15c",
+  "test_data_sha256": "5d79649a42df9d51215def8ffbdaf1c3f76c54b88b9bbaae721e8c6fd972cc36",
+  "accuracy": 0.8784722089767456,
+  "cohen_kappa": 0.8379629850387573,
+  "loss": 0.39144861698150635,
+  "row_normalized_confusion_pct": [
+    [
+      90.27777862548828,
+      1.388888955116272,
+      4.1666669845581055,
+      4.1666669845581055
+    ],
+    [
+      1.388888955116272,
+      91.66667175292969,
+      5.555555820465088,
+      1.388888955116272
+    ],
+    [
+      18.05555534362793,
+      4.1666669845581055,
+      72.22222137451172,
+      5.555555820465088
+    ],
+    [
+      1.388888955116272,
+      0.0,
+      1.388888955116272,
+      97.22222137451172
+    ]
+  ],
+  "checkpoint_sha256": "bb077b621739cae8f248862b5d5dfdbe4d2e3e9c9d77aab448e69068ca445d69"
+}
