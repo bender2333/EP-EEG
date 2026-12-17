@@ -2,13 +2,17 @@
 import argparse, hashlib, io, json, re, tarfile
 from pathlib import Path
 import torch
+import numpy as np
+from numpy.core.multiarray import scalar
+SAFE = [scalar, np.dtype, type(np.dtype("float64")), type(np.dtype("float32"))]
 
 PAT = re.compile(r"t-screen-(ep|bp)-A0[1-9]-s[0-4]-e250\.resume\.pt")
 KEYS = {"model","optimizer","schedule","protocol","epoch","qualified","observed","history","rng"}
 def sha(b): return hashlib.sha256(b).hexdigest()
 
 def validate(data, expected):
-    state = torch.load(io.BytesIO(data), weights_only=True, map_location="cpu")
+    with torch.serialization.safe_globals(SAFE):
+        state = torch.load(io.BytesIO(data), weights_only=True, map_location="cpu")
     assert set(state) == KEYS
     assert state["protocol"][6] == expected
     assert 0 < state["epoch"] <= 250
@@ -26,7 +30,7 @@ def inspect(a):
     elif isinstance(a, (list,tuple)):
         for v in a: inspect(v)
     else:
-        assert a is None or isinstance(a,(int,float,bool)),type(a)
+        assert a is None or isinstance(a,(int,float,bool,np.floating)),type(a)
 
 def main():
     p=argparse.ArgumentParser()
