@@ -1,0 +1,97 @@
+{
+  "method": "ep",
+  "subject": 2,
+  "seed": 0,
+  "epochs": 100,
+  "split": "T runs 0–3 train; runs 4–5 validation",
+  "source_sha256": "5ddd5cb520b1692c3ba1363f48d98f58f0e46f3699ee50d749947950fc39db27",
+  "commit": "ef8ac3df50c6fd65017cbd5f3d8f2fba208832df",
+  "optimizer": "AdamW",
+  "candidate_source_sha256": "dd9d036671d3dca1f8be9e337925b07bd213dd24d8471388df19179a4894d167",
+  "encoder": "official-tcformer-through-last-tcn-feature",
+  "archived_config_sha256": "0d4c74678f1f85cf1089301e01a78087181055536f5471a6d01a09379d6456c2",
+  "contraction_row_bound": 0.75,
+  "observed_row_mass": 0.75,
+  "training_wall_seconds": 628.9490637309937,
+  "device": "cpu",
+  "history": [
+    {
+      "epoch": 1,
+      "accuracy": 0.25,
+      "cohen_kappa": 0,
+      "last_epoch_refused_batches": 0,
+      "cumulative_qualified": 1
+    },
+    {
+      "epoch": 10,
+      "accuracy": 0.3020833333333333,
+      "cohen_kappa": 0.06944444444444442,
+      "last_epoch_refused_batches": 0,
+      "cumulative_qualified": 1
+    },
+    {
+      "epoch": 20,
+      "accuracy": 0.2916666666666667,
+      "cohen_kappa": 0.05555555555555558,
+      "last_epoch_refused_batches": 0,
+      "cumulative_qualified": 1
+    },
+    {
+      "epoch": 30,
+      "accuracy": 0.2916666666666667,
+      "cohen_kappa": 0.05555555555555558,
+      "last_epoch_refused_batches": 0,
+      "cumulative_qualified": 1
+    },
+    {
+      "epoch": 40,
+      "accuracy": 0.2604166666666667,
+      "cohen_kappa": 0.01388888888888884,
+      "last_epoch_refused_batches": 0,
+      "cumulative_qualified": 1
+    },
+    {
+      "epoch": 50,
+      "accuracy": 0.3125,
+      "cohen_kappa": 0.08333333333333337,
+      "last_epoch_refused_batches": 0,
+      "cumulative_qualified": 1
+    },
+    {
+      "epoch": 60,
+      "accuracy": 0.3333333333333333,
+      "cohen_kappa": 0.11111111111111116,
+      "last_epoch_refused_batches": 0,
+      "cumulative_qualified": 1
+    },
+    {
+      "epoch": 70,
+      "accuracy": 0.3229166666666667,
+      "cohen_kappa": 0.09722222222222221,
+      "last_epoch_refused_batches": 0,
+      "cumulative_qualified": 1
+    },
+    {
+      "epoch": 80,
+      "accuracy": 0.34375,
+      "cohen_kappa": 0.125,
+      "last_epoch_refused_batches": 0,
+      "cumulative_qualified": 1
+    },
+    {
+      "epoch": 90,
+      "accuracy": 0.3333333333333333,
+      "cohen_kappa": 0.11111111111111116,
+      "last_epoch_refused_batches": 0,
+      "cumulative_qualified": 1
+    },
+    {
+      "epoch": 100,
+      "accuracy": 0.3541666666666667,
+      "cohen_kappa": 0.13888888888888884,
+      "last_epoch_refused_batches": 0,
+      "cumulative_qualified": 1
+    }
+  ],
+  "checkpoint_sha256": "9149a3b4cd45ae30b66dda7d260c1de5899338325369d8b4102203e6f2aa1e89"
+}
