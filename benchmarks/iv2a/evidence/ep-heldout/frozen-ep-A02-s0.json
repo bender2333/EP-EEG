@@ -1,0 +1,51 @@
+{
+  "protocol_sha256": "092b1558023c65d7cfcff44e21337b1effae92c8413a0d2f9c5c752ab5fcc2bf",
+  "sources": {
+    "final_ep.py": "75dae0ea5a13cfef01985d75e92bb2a1feb56b7f5ace2520bb0c3c9711e47643",
+    "tc_linear_output.py": "60ab4306f78a4083411916f171a0dcd334cb6693fcf8da887d20ed7b29848e8c",
+    "baseline.py": "a157579b29fea7209154e67ae051acbc2fab5339bf530c6611036ec62c4e0ce7"
+  },
+  "upstream": "701a361640708ef1cc07cf22660d47edc6d9bf3c",
+  "train_data_sha256": "5ddd5cb520b1692c3ba1363f48d98f58f0e46f3699ee50d749947950fc39db27",
+  "config_sha256": "0d4c74678f1f85cf1089301e01a78087181055536f5471a6d01a09379d6456c2",
+  "seed": 0,
+  "subject": 2,
+  "method": "ep",
+  "epochs": 1000,
+  "batch_size": 48,
+  "threads": 2,
+  "train_split": "T runs 0–5",
+  "checkpoint_sha256": "62bf1ffd810138ef103fd72ffa32565a037ee33c67ec0008a30a0741eb68c8ce",
+  "qualification": 1,
+  "observed_row_mass": 0.2499999701976776,
+  "test_split": "E runs 0–5",
+  "test_data_sha256": "d63c454005d3a9b41d8440629482e855afc823339bdd0b5721842a7ee9cc7b12",
+  "accuracy": 0.7048611111111112,
+  "cohen_kappa": 0.6064814814814814,
+  "confusion": [
+    [
+      64,
+      6,
+      1,
+      1
+    ],
+    [
+      12,
+      47,
+      9,
+      4
+    ],
+    [
+      6,
+      15,
+      49,
+      2
+    ],
+    [
+      3,
+      11,
+      15,
+      43
+    ]
+  ]
+}
