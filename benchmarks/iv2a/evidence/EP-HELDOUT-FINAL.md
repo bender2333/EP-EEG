@@ -25,7 +25,7 @@ EP is 1.23 points below same-seed original TCFormer (same crop), and 1.43 points
 
 ## Provenance
 
-Real Day-1 EEG for train/scaling and Day-2 only for scoring (288 E trials per subject per method), four classes, no augmentation, seed 0, 1,000 epochs per fit. All 18 signed checkpoint digests were locked before first EP scoring. All fits met the convergence tolerance; all receipts were validated against the frozen source and the official recording SHA-256 checksums. No second-day tuning, raw EEG, or model binaries are in GitHub.
+Real Day-1 EEG for train/scaling and Day-2 only for scoring (288 E trials per subject per method), four classes, no augmentation, seed 0, 1,000 epochs per fit. All 18 checkpoint SHA-256 digests were locked before first EP scoring. All fits met the convergence tolerance; all receipts were validated against the frozen source and the official recording SHA-256 checksums. No second-day tuning, raw EEG, or model binaries are in GitHub.
 
 - [Frozen protocol](../EP-HELDOUT-PROTOCOL.md)
 - [Full score receipts and digest lock](ep-heldout/)
