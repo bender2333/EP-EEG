@@ -1,0 +1,94 @@
+{
+  "subject": 21,
+  "epochs": 100,
+  "train_files": {
+    "S021T06R01.csv": "04574dd3483f43d086ba1d111b50fcf765c9b266e65e83dc91fa3fbe167e3bcb",
+    "S021T07R01.csv": "245bdc7e99dc44e370c2e717a5fc5dc9304f3140a03bd1c6167bbe4912e54ecc",
+    "S021T08R01.csv": "586756b5c9287b05f7b2a514b5a89560bbda60e8fcfbb2f27ecbd143de316b57"
+  },
+  "protocol": "55a6a24b10d13333ee4e037d62df6cf12c33a7a5e2bb55e77d48a2380f6460b2",
+  "trained": {
+    "ep": {
+      "sha256": "e8c1c992f21545a050024a0bf48536e924c797ce247d269293cc339b1daba232",
+      "steps": 300,
+      "parameters": 1316,
+      "row_mass": 0.25
+    },
+    "bp": {
+      "sha256": "96f1ce42d0c25aaa8e55f5e66c10b62824c2b1754e4d6067aee7181160ddf51d",
+      "steps": 300,
+      "parameters": 1316,
+      "row_mass": 0.25
+    }
+  },
+  "test_files": {
+    "S021T06R02.csv": "ae8ce714974eb3871735c6d85df38b29645c43a67ed81c439953b402aedb83d5",
+    "S021T07R02.csv": "be34c473f091da1471255feb18979bee81570a138998fb61c3b47a73db9c922e",
+    "S021T08R02.csv": "f41856ca78ee04e954e309d43f963a6a78de0737c4a51bc0224ca7ec083ecbcf"
+  },
+  "scores": {
+    "lda": {
+      "acc": 0.6111111111111112,
+      "kappa": 0.41666666666666663,
+      "cm": [
+        [
+          12,
+          0,
+          0
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          3,
+          3,
+          6
+        ]
+      ]
+    },
+    "ep": {
+      "acc": 0.2777777777777778,
+      "kappa": -0.08333333333333326,
+      "cm": [
+        [
+          0,
+          0,
+          12
+        ],
+        [
+          0,
+          0,
+          12
+        ],
+        [
+          0,
+          2,
+          10
+        ]
+      ]
+    },
+    "bp": {
+      "acc": 0.2777777777777778,
+      "kappa": -0.08333333333333326,
+      "cm": [
+        [
+          0,
+          0,
+          12
+        ],
+        [
+          0,
+          0,
+          12
+        ],
+        [
+          0,
+          2,
+          10
+        ]
+      ]
+    }
+  }
+}

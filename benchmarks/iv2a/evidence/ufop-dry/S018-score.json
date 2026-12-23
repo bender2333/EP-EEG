@@ -1,0 +1,94 @@
+{
+  "subject": 18,
+  "epochs": 100,
+  "train_files": {
+    "S018T06R01.csv": "7f9e71766631ded49ce2f85964d4930ea42a219c7c8c5ea6e49974d64a826ddf",
+    "S018T07R01.csv": "4ea00d7123a21bca1e16a043d1fc1075c781ffc372bd7eccee02b836d3d6f6dc",
+    "S018T08R01.csv": "d93f25a4ad254e64f05c1057753f84fbf3c477f939b95468130a18221065cfd5"
+  },
+  "protocol": "55a6a24b10d13333ee4e037d62df6cf12c33a7a5e2bb55e77d48a2380f6460b2",
+  "trained": {
+    "ep": {
+      "sha256": "0a69e033bf523657d63c1fcf27b07685d504466f5f5d591e6f0ffc4afd4680ee",
+      "steps": 300,
+      "parameters": 1316,
+      "row_mass": 0.2499999850988388
+    },
+    "bp": {
+      "sha256": "c4fcb97df71d167084ccd62b0b7d159928f1cc35cd05b36f1307fe2024d25308",
+      "steps": 300,
+      "parameters": 1316,
+      "row_mass": 0.25
+    }
+  },
+  "test_files": {
+    "S018T06R02.csv": "fd04a638f96c21211088fe3f343adf95b73e1723ed3b9315ff774879f752b5ec",
+    "S018T07R02.csv": "72704ca37683e4829757f0fea10cac29b4a19fee71b203f7aff6b4716caca758",
+    "S018T08R02.csv": "b655bc388b976c6f0c7c97bf7699b5ec682abc25b7c41722b24544ced2065cc8"
+  },
+  "scores": {
+    "lda": {
+      "acc": 0.3888888888888889,
+      "kappa": 0.08333333333333337,
+      "cm": [
+        [
+          0,
+          5,
+          7
+        ],
+        [
+          1,
+          4,
+          7
+        ],
+        [
+          0,
+          2,
+          10
+        ]
+      ]
+    },
+    "ep": {
+      "acc": 0.3333333333333333,
+      "kappa": 0.0,
+      "cm": [
+        [
+          0,
+          0,
+          12
+        ],
+        [
+          0,
+          0,
+          12
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ]
+    },
+    "bp": {
+      "acc": 0.3333333333333333,
+      "kappa": 0.0,
+      "cm": [
+        [
+          0,
+          0,
+          12
+        ],
+        [
+          0,
+          0,
+          12
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ]
+    }
+  }
+}
