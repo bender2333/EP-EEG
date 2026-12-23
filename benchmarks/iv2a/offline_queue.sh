@@ -10,8 +10,10 @@ run(){
 (
  flock -n 9
  for s in {1..9}; do
-  ps=(); for m in native-ep native-bp dense-ep dense-bp; do run "$s" "$m" & ps+=("$!"); done
+  for head in native dense; do
+  ps=(); for m in "$head-ep" "$head-bp"; do run "$s" "$m" & ps+=("$!"); done
   result=0; for p in "${ps[@]}";do wait "$p" || result=1;done; test "$result" = 0
+  done
   echo "ablation subject $s complete"
  done
 ) 9>>ep-ablation/queue.lock
