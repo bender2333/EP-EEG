@@ -1,5 +1,0 @@
-# Offline hybrid EP ablation (before online replay)
-
-Exploratory Day-1-only paired 2×2 factorial screen, subject-specific, 9 participants, seed 0, 150 epochs fixed, runs 0–3 train and 4–5 validation, no augmentation, 22 actual BCI IV-2a channels, no E file reference. Use terminal epoch 150 validation accuracy and κ; earlier epochs describe trajectories only. The old E has been scored and is not fresh confirmation.
-
-Factors: (1) native grouped constrained TCFormer classifier versus dense four-logit readout, holding the TCN, features and recurrence fixed; this is an architectural package contrast, not isolated parameter count; (2) centered EP energy-input gradient versus backpropagated cross-entropy through unrolled free states for the whole drive (includes native/dense projection and deep encoder). Both use the *same* local EP update for symmetric recurrent weights. For each head, paired methods share architecture, initialization, data and minibatch RNG. Compare EP–BP at each head, native–dense at each learning rule, and their interaction (paired by participant). Report convergence/refusals and participant bootstrap intervals. This is not fully local learning.
