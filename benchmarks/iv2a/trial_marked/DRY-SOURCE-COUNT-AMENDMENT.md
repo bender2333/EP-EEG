@@ -1,3 +1,0 @@
-# Dry source-count validation amendment (before held-setting access)
-
-Training import uncovered one interrupted, real S07 NT24 acquisition: 13 feedback periods (6 and 7 per class), not nominal 24. Preserve it and actual class counts rather than fabricate trials, drop the participant or silently force balance. Amend only the input validation: both classes represented, no more than nominal 24 valid source events; retain each real one-second qualifying window exactly as originally specified. No held-setting files downloaded/read in this correction, no model/split/hyperparameter/timing change, and rerun all dry fits from scratch under revised source checksum. The separate wet screening and feedback locks remain unchanged.
