@@ -1,0 +1,29 @@
+{
+  "script_sha256": "0a64b758403dc66ffa2dc4ddda0a066e6a71a9c670f7c0f6c1ef78d814f80d76",
+  "manifest_sha256": {
+    "dry": "b5ea7807e9436c4f6a56221b8558f4bcf662c3fc617fc6c75f3a74d7eb911d11",
+    "wet": "53fae6961d07e03e5606bd97aeb61466b060ca0514d05817c295129bae5c9473"
+  },
+  "seed": 0,
+  "epochs": 150,
+  "held": [
+    "BW120",
+    "CV350",
+    "NT48"
+  ],
+  "wet_train": 3,
+  "wet_test": 4,
+  "train_wet_window": [
+    0,
+    4
+  ],
+  "dry_window": [
+    0,
+    1
+  ],
+  "methods": [
+    "EP",
+    "BP",
+    "FBCSP shrinkage LDA"
+  ]
+}
