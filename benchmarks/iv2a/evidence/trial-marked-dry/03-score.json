@@ -1,0 +1,228 @@
+{
+  "subject": 3,
+  "train": [
+    {
+      "name": "BW30.dat",
+      "sha256": "f0566b1917e043a45931cec8a97611c269626f5cd5dfc0ee93989e4715068634",
+      "n": 24,
+      "class_counts": [
+        12,
+        12
+      ],
+      "original": [
+        12,
+        12
+      ],
+      "too_short": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "BW60.dat",
+      "sha256": "02682cb1864332158e656eda00dfc2fa0a3e0acdeff1aa58e834cf3253ae4979",
+      "n": 24,
+      "class_counts": [
+        12,
+        12
+      ],
+      "original": [
+        12,
+        12
+      ],
+      "too_short": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "BW90.dat",
+      "sha256": "8389274d4d73461d9ff468072ffede865dae9a1f28efc164175fa5d40296f6fd",
+      "n": 22,
+      "class_counts": [
+        11,
+        11
+      ],
+      "original": [
+        12,
+        12
+      ],
+      "too_short": [
+        1,
+        1
+      ]
+    },
+    {
+      "name": "CV200.dat",
+      "sha256": "5e6ce5eb2837fd9cf85c7609424a07815cb2a7f3ea92f0e9866b7a5597f90c71",
+      "n": 20,
+      "class_counts": [
+        12,
+        8
+      ],
+      "original": [
+        12,
+        12
+      ],
+      "too_short": [
+        0,
+        4
+      ]
+    },
+    {
+      "name": "CV250.dat",
+      "sha256": "849f4c2b69d1c3e82dc460dd77aa84ac74209650354d65cffb0b91605570c2c9",
+      "n": 24,
+      "class_counts": [
+        12,
+        12
+      ],
+      "original": [
+        12,
+        12
+      ],
+      "too_short": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "CV300.dat",
+      "sha256": "fa3fe0277fe28d2fef6f1850a2418c4e01c5d262e3300de5e5d40631e0ee8205",
+      "n": 22,
+      "class_counts": [
+        11,
+        11
+      ],
+      "original": [
+        12,
+        12
+      ],
+      "too_short": [
+        1,
+        1
+      ]
+    },
+    {
+      "name": "NT24.dat",
+      "sha256": "b0bf129f5c76606157fdb0daa7fdb237042e1e24bc7345d3bd80894b768a3a92",
+      "n": 13,
+      "class_counts": [
+        7,
+        6
+      ],
+      "original": [
+        12,
+        12
+      ],
+      "too_short": [
+        5,
+        6
+      ]
+    }
+  ],
+  "epochs": 150,
+  "steps": 1050,
+  "checkpoint_sha256": "e3e645c7c40decc7831e7f2d3254b23d863a690be419765e9ca27038c6c1e1c6",
+  "protocol": "383b256a00fbe42c7c6b5a6a86f79df8478959e628f6cbdff4995938aa6ddcd1",
+  "test": [
+    {
+      "name": "BW120.dat",
+      "sha256": "1faead467902e7886bd3e47184d48901783deebdb03a8d900ba35682e42997dc",
+      "n": 20,
+      "class_counts": [
+        10,
+        10
+      ],
+      "original": [
+        12,
+        12
+      ],
+      "too_short": [
+        2,
+        2
+      ]
+    },
+    {
+      "name": "CV350.dat",
+      "sha256": "fad88f01551899c8e71764c16fe7fa43b2bc843b719fb2964e50a1a4ba1ff2e4",
+      "n": 20,
+      "class_counts": [
+        10,
+        10
+      ],
+      "original": [
+        12,
+        12
+      ],
+      "too_short": [
+        2,
+        2
+      ]
+    },
+    {
+      "name": "NT48.dat",
+      "sha256": "b1b69b26132bee9fdd542505dbb9111b8735c2c07b074af82f38cc6cee19b349",
+      "n": 24,
+      "class_counts": [
+        12,
+        12
+      ],
+      "original": [
+        12,
+        12
+      ],
+      "too_short": [
+        0,
+        0
+      ]
+    }
+  ],
+  "scores": {
+    "lda": {
+      "acc": 0.546875,
+      "balanced": 0.546875,
+      "kappa": 0.09375,
+      "cm": [
+        [
+          20,
+          12
+        ],
+        [
+          17,
+          15
+        ]
+      ]
+    },
+    "ep": {
+      "acc": 0.546875,
+      "balanced": 0.546875,
+      "kappa": 0.09375,
+      "cm": [
+        [
+          20,
+          12
+        ],
+        [
+          17,
+          15
+        ]
+      ]
+    },
+    "bp": {
+      "acc": 0.546875,
+      "balanced": 0.546875,
+      "kappa": 0.09375,
+      "cm": [
+        [
+          20,
+          12
+        ],
+        [
+          17,
+          15
+        ]
+      ]
+    }
+  }
+}

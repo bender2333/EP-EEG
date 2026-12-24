@@ -1,0 +1,228 @@
+{
+  "subject": 5,
+  "train": [
+    {
+      "name": "BW30.dat",
+      "sha256": "087f4cc830668f6a20c0f37ae0d94ab6a422b1e82cd58cd8b44f719240eb9b2e",
+      "n": 23,
+      "class_counts": [
+        11,
+        12
+      ],
+      "original": [
+        12,
+        12
+      ],
+      "too_short": [
+        1,
+        0
+      ]
+    },
+    {
+      "name": "BW60.dat",
+      "sha256": "68f012f1c0e825848d98c0d810c69531425c097bcee521b30158c463f8e9bffd",
+      "n": 24,
+      "class_counts": [
+        12,
+        12
+      ],
+      "original": [
+        12,
+        12
+      ],
+      "too_short": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "BW90.dat",
+      "sha256": "739d65e3ffb878b276a1e8e56cfff1cb4b7d2ff451a901189903867ecf1549ab",
+      "n": 24,
+      "class_counts": [
+        12,
+        12
+      ],
+      "original": [
+        12,
+        12
+      ],
+      "too_short": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "CV200.dat",
+      "sha256": "8c437229513c6e3734e53e03b3a5054887ebde9616630ec277283e5dcc4052fa",
+      "n": 23,
+      "class_counts": [
+        12,
+        11
+      ],
+      "original": [
+        12,
+        12
+      ],
+      "too_short": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "CV250.dat",
+      "sha256": "fe6797dbb9a0aabce63735c9cdff5f275702a437f9f36bc295ac52e1c8868ce6",
+      "n": 24,
+      "class_counts": [
+        12,
+        12
+      ],
+      "original": [
+        12,
+        12
+      ],
+      "too_short": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "CV300.dat",
+      "sha256": "6e1cd366219f9aa323c2b0f1723e61e551f44923a6ec72fb0ff5ac31f2ba62ea",
+      "n": 24,
+      "class_counts": [
+        12,
+        12
+      ],
+      "original": [
+        12,
+        12
+      ],
+      "too_short": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "NT24.dat",
+      "sha256": "0b6f47f6bfc014ed8b3647be8cde7a9af2e6442601322cdd0ddae66fab19cd8a",
+      "n": 24,
+      "class_counts": [
+        12,
+        12
+      ],
+      "original": [
+        12,
+        12
+      ],
+      "too_short": [
+        0,
+        0
+      ]
+    }
+  ],
+  "epochs": 150,
+  "steps": 1050,
+  "checkpoint_sha256": "ee3b8ac78d3e85afa4c02f7a9e3f9cedf0fac707c7a7922a72c52dad44e8b062",
+  "protocol": "383b256a00fbe42c7c6b5a6a86f79df8478959e628f6cbdff4995938aa6ddcd1",
+  "test": [
+    {
+      "name": "BW120.dat",
+      "sha256": "dd63dbd6655539f5bcce5c9c2203ff299a88bfc0d910bb9434ee7a0f9cf4d8ee",
+      "n": 23,
+      "class_counts": [
+        11,
+        12
+      ],
+      "original": [
+        12,
+        12
+      ],
+      "too_short": [
+        1,
+        0
+      ]
+    },
+    {
+      "name": "CV350.dat",
+      "sha256": "badc966cda4f2529801f36bef6bc5e5b0e77eb13b89a5029a2fe89da7aee5c53",
+      "n": 19,
+      "class_counts": [
+        8,
+        11
+      ],
+      "original": [
+        12,
+        12
+      ],
+      "too_short": [
+        4,
+        1
+      ]
+    },
+    {
+      "name": "NT48.dat",
+      "sha256": "29f3fcc156fcc435d39d54b4a8cae6c44f937801bbc053cbaec2549232fb6ca4",
+      "n": 24,
+      "class_counts": [
+        12,
+        12
+      ],
+      "original": [
+        12,
+        12
+      ],
+      "too_short": [
+        0,
+        0
+      ]
+    }
+  ],
+  "scores": {
+    "lda": {
+      "acc": 0.5757575757575758,
+      "balanced": 0.5760368663594471,
+      "kappa": 0.1515151515151515,
+      "cm": [
+        [
+          18,
+          13
+        ],
+        [
+          15,
+          20
+        ]
+      ]
+    },
+    "ep": {
+      "acc": 0.5909090909090909,
+      "balanced": 0.5903225806451613,
+      "kappa": 0.18031278748850044,
+      "cm": [
+        [
+          18,
+          13
+        ],
+        [
+          14,
+          21
+        ]
+      ]
+    },
+    "bp": {
+      "acc": 0.5909090909090909,
+      "balanced": 0.5903225806451613,
+      "kappa": 0.18031278748850044,
+      "cm": [
+        [
+          18,
+          13
+        ],
+        [
+          14,
+          21
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "subject": 10,
+  "train": [
+    {
+      "name": "BW30.dat",
+      "sha256": "93b9aa462bcd7cba224ba103ec7e8a71de869ce96a0bb96ca2797d66dd3e5c53",
+      "n": 23,
+      "class_counts": [
+        12,
+        11
+      ],
+      "original": [
+        12,
+        12
+      ],
+      "too_short": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "BW60.dat",
+      "sha256": "8bd7a13366a139caf6c2ab40743d958ffb929a0f071906a619e7ae985ff19ab2",
+      "n": 24,
+      "class_counts": [
+        12,
+        12
+      ],
+      "original": [
+        12,
+        12
+      ],
+      "too_short": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "BW90.dat",
+      "sha256": "ab12c6f08aca41e9ba7b70672f24dfc4f5ea6189f3a003cc71c42def7131bfd5",
+      "n": 24,
+      "class_counts": [
+        12,
+        12
+      ],
+      "original": [
+        12,
+        12
+      ],
+      "too_short": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "CV200.dat",
+      "sha256": "e4eb7a229fb12f74848019a6009c28cb7ceedc841fc6ec69cfd8877fc1b162c7",
+      "n": 24,
+      "class_counts": [
+        12,
+        12
+      ],
+      "original": [
+        12,
+        12
+      ],
+      "too_short": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "CV250.dat",
+      "sha256": "15b9486ecb272355020ed0eb86934d1ae1604ee099d5f1afeecf2eba71f304cb",
+      "n": 24,
+      "class_counts": [
+        12,
+        12
+      ],
+      "original": [
+        12,
+        12
+      ],
+      "too_short": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "CV300.dat",
+      "sha256": "4e9a24865b00720e3006fbc8ce84dddff35bb0f74ae4f71467cba1e4cef3d6fd",
+      "n": 22,
+      "class_counts": [
+        10,
+        12
+      ],
+      "original": [
+        12,
+        12
+      ],
+      "too_short": [
+        2,
+        0
+      ]
+    },
+    {
+      "name": "NT24.dat",
+      "sha256": "3ede3631e63cac250aa56c5104b76dc1089c41974696ed0da313972da93a875b",
+      "n": 24,
+      "class_counts": [
+        12,
+        12
+      ],
+      "original": [
+        12,
+        12
+      ],
+      "too_short": [
+        0,
+        0
+      ]
+    }
+  ],
+  "epochs": 150,
+  "steps": 1050,
+  "checkpoint_sha256": "c853a81aeede53b6fa0b3eb82fe750574a48720a597493e847622d6dc5969631",
+  "protocol": "383b256a00fbe42c7c6b5a6a86f79df8478959e628f6cbdff4995938aa6ddcd1",
+  "test": [
+    {
+      "name": "BW120.dat",
+      "sha256": "9134fe678ccbd5a608779bcf4af8bcec797f1200d665d2fc78cd7d65208e3c16",
+      "n": 24,
+      "class_counts": [
+        12,
+        12
+      ],
+      "original": [
+        12,
+        12
+      ],
+      "too_short": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "CV350.dat",
+      "sha256": "be406cb0184a0bd2a4fd19744a7cba5198b1759bece0da46524a1c3e54847bf4",
+      "n": 21,
+      "class_counts": [
+        12,
+        9
+      ],
+      "original": [
+        12,
+        12
+      ],
+      "too_short": [
+        0,
+        3
+      ]
+    },
+    {
+      "name": "NT48.dat",
+      "sha256": "ce2173e151929516a5986f7f17ad9163fad236fc45e1f30ca219bde18120d1b1",
+      "n": 21,
+      "class_counts": [
+        10,
+        11
+      ],
+      "original": [
+        12,
+        12
+      ],
+      "too_short": [
+        2,
+        1
+      ]
+    }
+  ],
+  "scores": {
+    "lda": {
+      "acc": 0.5606060606060606,
+      "balanced": 0.5615808823529411,
+      "kappa": 0.12282309807516045,
+      "cm": [
+        [
+          18,
+          16
+        ],
+        [
+          13,
+          19
+        ]
+      ]
+    },
+    "ep": {
+      "acc": 0.5606060606060606,
+      "balanced": 0.5625,
+      "kappa": 0.12442817932296446,
+      "cm": [
+        [
+          17,
+          17
+        ],
+        [
+          12,
+          20
+        ]
+      ]
+    },
+    "bp": {
+      "acc": 0.5606060606060606,
+      "balanced": 0.5625,
+      "kappa": 0.12442817932296446,
+      "cm": [
+        [
+          17,
+          17
+        ],
+        [
+          12,
+          20
+        ]
+      ]
+    }
+  }
+}
