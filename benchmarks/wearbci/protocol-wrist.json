@@ -1,0 +1,35 @@
+{
+  "source_sha256": "b6975a74d1eb5e16a2a0d88af7a5e30f75e337aa263b277970542592defbccd6",
+  "subjects": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "horizon_seconds": [
+    0.1,
+    0.25,
+    0.5
+  ],
+  "target_mean_duration_s": 0.1,
+  "history_s": 2,
+  "split": "same subject each actual recording 60/20/20 chronological with guards",
+  "epoch_limit": 30,
+  "seed": 0,
+  "protocol": "WearBCI causal POC",
+  "onset_proxy": "low history movement q20 and high future change q75 fit on train; report only n>=5",
+  "targets": "left_wrist six-axis diagnostic",
+  "stride_s": 1,
+  "target_min_samples": 3,
+  "target_max_edge_gap_ms": 70,
+  "imu_history_max_age_ms": 150,
+  "split_guard_start_s": 8,
+  "split_guard_end_s": 1.6,
+  "grid": [
+    "eeg8-100"
+  ]
+}
