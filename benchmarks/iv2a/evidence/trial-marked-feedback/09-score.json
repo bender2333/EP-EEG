@@ -1,0 +1,78 @@
+{
+  "subject": 9,
+  "train": [
+    {
+      "name": "B09T.mat",
+      "sha256": "4f017991a64ceabb2ca73abf6f3c620b2b8fd7468184f52a8444dfdec1ee2adc",
+      "n": 160,
+      "class_counts": [
+        80,
+        80
+      ],
+      "session": 3
+    }
+  ],
+  "epochs": 150,
+  "steps": 1050,
+  "checkpoint_sha256": "ac34a609612f493f4e162a1c8112b067aec73e5facaea7c5bbd4e4ece0a52103",
+  "protocol": "d1bf4c431cb5d11f3e9a46bd8d786a8f9d886e473917d874c9e70b4fd6c79f76",
+  "test": [
+    {
+      "name": "B09E.mat",
+      "sha256": "99f3937393a3c4982beda69850cf3c6cde98dd33e1733a9d67a787e10f407bfd",
+      "n": 160,
+      "class_counts": [
+        80,
+        80
+      ],
+      "session": 4
+    }
+  ],
+  "scores": {
+    "lda": {
+      "acc": 0.475,
+      "balanced": 0.475,
+      "kappa": -0.050000000000000044,
+      "cm": [
+        [
+          38,
+          42
+        ],
+        [
+          42,
+          38
+        ]
+      ]
+    },
+    "ep": {
+      "acc": 0.525,
+      "balanced": 0.525,
+      "kappa": 0.050000000000000044,
+      "cm": [
+        [
+          47,
+          33
+        ],
+        [
+          43,
+          37
+        ]
+      ]
+    },
+    "bp": {
+      "acc": 0.525,
+      "balanced": 0.525,
+      "kappa": 0.050000000000000044,
+      "cm": [
+        [
+          47,
+          33
+        ],
+        [
+          43,
+          37
+        ]
+      ]
+    }
+  }
+}
