@@ -1,0 +1,26 @@
+{
+  "source_sha256": "b82930d6517ba7db732c8f9ccec645f5a2522877f568b427a36bed21c93d720c",
+  "manifest_sha256": "cc1dd29a6891d38c68a335d1f2af9f4d797a56df7d73017ab94718bec919ace1",
+  "subjects": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "day1": "earlier runs train, last run validation",
+  "day2": "all runs held",
+  "horizons_s": [
+    0.25,
+    0.5,
+    1.0
+  ],
+  "target_tolerance_s": 0.25,
+  "fs": 250,
+  "history_s": 2,
+  "stride_s": 0.1,
+  "seed": 0,
+  "epochs": 25,
+  "threshold": "causal 10Hz lowpass norm positive difference >2000 scaled auxiliary units, 3 consecutive samples"
+}
