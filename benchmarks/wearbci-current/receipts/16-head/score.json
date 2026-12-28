@@ -1,0 +1,404 @@
+{
+  "subject": 16,
+  "placement": "head",
+  "n_test": 279,
+  "audit": {
+    "records": [
+      {
+        "record": "body_movement/body_movement_eye_movement.csv",
+        "EEG": {
+          "n": 17502,
+          "reversals": 0,
+          "max_reversal_ms": 0.0,
+          "duplicates": 0,
+          "p99_positive_interval_ms": 4.000186920166016
+        },
+        "IMU": {
+          "n": 6948,
+          "reversals": 0,
+          "max_reversal_ms": 0.0,
+          "duplicates": 4641,
+          "p99_positive_interval_ms": 59.999942779541016
+        },
+        "overlap_s": 69.95800018310547,
+        "counts": {
+          "test": 20
+        },
+        "source": {
+          "eeg": "e4363ba08015390a3f664f8574fbbee6f9df29de3ce010d6312b17991d0b1606",
+          "imu": "0259af9386bd80cfaf34451d2dd43d037abcace1b5329c4e20781d369ad21de5"
+        }
+      },
+      {
+        "record": "body_movement/body_movement_nodding.csv",
+        "EEG": {
+          "n": 17508,
+          "reversals": 0,
+          "max_reversal_ms": 0.0,
+          "duplicates": 0,
+          "p99_positive_interval_ms": 4.000186920166016
+        },
+        "IMU": {
+          "n": 6948,
+          "reversals": 0,
+          "max_reversal_ms": 0.0,
+          "duplicates": 4630,
+          "p99_positive_interval_ms": 59.999942779541016
+        },
+        "overlap_s": 69.99000024795532,
+        "counts": {
+          "test": 20
+        },
+        "source": {
+          "eeg": "b668e3b1c7097e98052e0e943185aedbf2de39a9bcf70b6be609fe25cb9ceb2e",
+          "imu": "047850e8c1bbdad88f0c43a473361e61c3756df2740962ef00b1a2a38a1c3f9d"
+        }
+      },
+      {
+        "record": "body_movement/body_movement_shaking_head.csv",
+        "EEG": {
+          "n": 17501,
+          "reversals": 0,
+          "max_reversal_ms": 0.0,
+          "duplicates": 0,
+          "p99_positive_interval_ms": 4.000186920166016
+        },
+        "IMU": {
+          "n": 6930,
+          "reversals": 0,
+          "max_reversal_ms": 0.0,
+          "duplicates": 4622,
+          "p99_positive_interval_ms": 59.999942779541016
+        },
+        "overlap_s": 69.96199989318848,
+        "counts": {
+          "test": 20
+        },
+        "source": {
+          "eeg": "3f8f6c00821716c6c04afe631c1c4ae4729d05315e796dc02e2f8b7705f1fdc3",
+          "imu": "167c3aee1719f068ac6772806fecac5566406400badba17bdd3b99d6dc49f2eb"
+        }
+      },
+      {
+        "record": "body_movement/body_movement_stretching_arm.csv",
+        "EEG": {
+          "n": 17503,
+          "reversals": 0,
+          "max_reversal_ms": 0.0,
+          "duplicates": 0,
+          "p99_positive_interval_ms": 4.000186920166016
+        },
+        "IMU": {
+          "n": 6945,
+          "reversals": 0,
+          "max_reversal_ms": 0.0,
+          "duplicates": 4617,
+          "p99_positive_interval_ms": 59.999942779541016
+        },
+        "overlap_s": 69.98900008201599,
+        "counts": {
+          "test": 20
+        },
+        "source": {
+          "eeg": "54fc7e63d1c5e0f79326a242e0869849af4573d753df21674dc5c38ac04203b7",
+          "imu": "7dc6bf84f78c2000eae45ab6e6d4e3165f79b8da3f24f3024df07ec47bb841ef"
+        }
+      },
+      {
+        "record": "body_movement/body_movement_tapping.csv",
+        "EEG": {
+          "n": 17508,
+          "reversals": 0,
+          "max_reversal_ms": 0.0,
+          "duplicates": 0,
+          "p99_positive_interval_ms": 4.000186920166016
+        },
+        "IMU": {
+          "n": 6948,
+          "reversals": 0,
+          "max_reversal_ms": 0.0,
+          "duplicates": 4620,
+          "p99_positive_interval_ms": 59.999942779541016
+        },
+        "overlap_s": 69.99100017547607,
+        "counts": {
+          "test": 20
+        },
+        "source": {
+          "eeg": "585c88a9c5311c37cb87ff66ecdaeb858cd36c03586dc676485411e0d9ccac06",
+          "imu": "34e0ed68bdc3ad702db1a8551b14f29fc7f0dc4a73663a738f5cdc6ab38713ed"
+        }
+      },
+      {
+        "record": "navigation/navigation.csv",
+        "EEG": {
+          "n": 17087,
+          "reversals": 0,
+          "max_reversal_ms": 0.0,
+          "duplicates": 0,
+          "p99_positive_interval_ms": 4.000186920166016
+        },
+        "IMU": {
+          "n": 6768,
+          "reversals": 0,
+          "max_reversal_ms": 0.0,
+          "duplicates": 4434,
+          "p99_positive_interval_ms": 62.00003623962402
+        },
+        "overlap_s": 68.31000018119812,
+        "counts": {
+          "test": 19
+        },
+        "source": {
+          "eeg": "bc46e2a4b41b6c6109573cca07351ad3157d58164ecea5d1ffb039dac00edb0b",
+          "imu": "a79d3a696db18b3f33ac3a67d3393e77f99cb018f41b6f93b2ae7b1d5950b5f2"
+        }
+      },
+      {
+        "record": "walking/walking_fast_4.csv",
+        "EEG": {
+          "n": 30006,
+          "reversals": 0,
+          "max_reversal_ms": 0.0,
+          "duplicates": 0,
+          "p99_positive_interval_ms": 4.000186920166016
+        },
+        "IMU": {
+          "n": 11802,
+          "reversals": 0,
+          "max_reversal_ms": 0.0,
+          "duplicates": 7869,
+          "p99_positive_interval_ms": 88.99991273880005
+        },
+        "overlap_s": 119.99814414978027,
+        "counts": {
+          "test": 40
+        },
+        "source": {
+          "eeg": "35a17b764922c7888fe1d2fb483da77fd0deb65521911557a7ced1485e928ccc",
+          "imu": "56a171e718f1b35850ec444b80f2a257a0f977df5de4f48f3a398f104154a13b"
+        }
+      },
+      {
+        "record": "walking/walking_medium_3.csv",
+        "EEG": {
+          "n": 30003,
+          "reversals": 0,
+          "max_reversal_ms": 0.0,
+          "duplicates": 0,
+          "p99_positive_interval_ms": 4.000186920166016
+        },
+        "IMU": {
+          "n": 11580,
+          "reversals": 0,
+          "max_reversal_ms": 0.0,
+          "duplicates": 7671,
+          "p99_positive_interval_ms": 90.00015258789062
+        },
+        "overlap_s": 119.9760000705719,
+        "counts": {
+          "test": 40
+        },
+        "source": {
+          "eeg": "3a22761cf2f67ec049286e7aa9724c6efba46a2bbd88fffb3118593ebdca4050",
+          "imu": "0556a121c1f6b6a827f5d1646d9b420922bd688f66723a4b86620d67db2f3f2b"
+        }
+      },
+      {
+        "record": "walking/walking_slow_2.csv",
+        "EEG": {
+          "n": 30004,
+          "reversals": 0,
+          "max_reversal_ms": 0.0,
+          "duplicates": 0,
+          "p99_positive_interval_ms": 4.000186920166016
+        },
+        "IMU": {
+          "n": 11871,
+          "reversals": 0,
+          "max_reversal_ms": 0.0,
+          "duplicates": 7919,
+          "p99_positive_interval_ms": 88.99998664855957
+        },
+        "overlap_s": 119.97199988365173,
+        "counts": {
+          "test": 40
+        },
+        "source": {
+          "eeg": "c14c00bdae3c7f87e7b2fe31729d5cceba5aa8e9bb2e4ed3ff1b3775f6962efc",
+          "imu": "bcb41f8281441bcbac4cd20e143d588b265c200343cba63d3c92bb01e97d0795"
+        }
+      },
+      {
+        "record": "walking/walking_static_0.csv",
+        "EEG": {
+          "n": 30007,
+          "reversals": 0,
+          "max_reversal_ms": 0.0,
+          "duplicates": 0,
+          "p99_positive_interval_ms": 4.000186920166016
+        },
+        "IMU": {
+          "n": 11673,
+          "reversals": 0,
+          "max_reversal_ms": 0.0,
+          "duplicates": 7869,
+          "p99_positive_interval_ms": 90.00015258789062
+        },
+        "overlap_s": 120.0019998550415,
+        "counts": {
+          "test": 40
+        },
+        "source": {
+          "eeg": "491934c6203d66462aefb126d45b384f46942336d0fc8a95fb0b7df501e3bf59",
+          "imu": "c2d860323582f13307ba6566c620dbe494f71b919ecdc0d39119e61b3883bf61"
+        }
+      }
+    ],
+    "missing": [
+      "static/static_1_quiet_eyes_closed.csv",
+      "static/static_2_quiet_eyes_closed.csv",
+      "static/static_3_quiet_eyes_closed.csv",
+      "static/static_4_quiet_eyes_open.csv",
+      "static/static_5_quiet_eyes_open.csv",
+      "static/static_6_quiet_eyes_open.csv"
+    ]
+  },
+  "metrics": {
+    "mean": {
+      "n": 279,
+      "r2": 0.0,
+      "nrmse": 1.0829435693350593,
+      "corr": null,
+      "corr_axes": 0,
+      "axis_rmse": [
+        0.0924524600731494,
+        0.09194869911047739,
+        0.1285979237168999,
+        8.699306062444093,
+        14.945432278478274,
+        13.659827691029179
+      ]
+    },
+    "context": {
+      "n": 279,
+      "r2": 0.09380898532911752,
+      "nrmse": 1.0308980130126135,
+      "corr": 0.1761185920007751,
+      "corr_axes": 6,
+      "axis_rmse": [
+        0.09243248708515055,
+        0.07892739277893514,
+        0.10208937653873881,
+        8.789486693515077,
+        15.081661257607418,
+        13.688973672623813
+      ]
+    },
+    "ridge": {
+      "n": 279,
+      "r2": -0.18896409184362506,
+      "nrmse": 1.1808376615040101,
+      "corr": 0.1679998353416281,
+      "corr_axes": 6,
+      "axis_rmse": [
+        0.11550758339695784,
+        0.09060345992431888,
+        0.13033213178963945,
+        11.331567582688107,
+        15.304625859406638,
+        14.774103001209665
+      ]
+    },
+    "tc_raw": {
+      "n": 279,
+      "r2": -0.03638400953298104,
+      "nrmse": 1.1024684720492406,
+      "corr": 0.2659545226244051,
+      "corr_axes": 6,
+      "axis_rmse": [
+        0.08486023287067207,
+        0.09687445453304376,
+        0.15298946942682498,
+        8.71480524166871,
+        14.695663085158602,
+        12.836396670932634
+      ]
+    },
+    "tc_low": {
+      "n": 279,
+      "r2": -0.2993405394526847,
+      "nrmse": 1.2344324255521282,
+      "corr": 0.21239788692259307,
+      "corr_axes": 6,
+      "axis_rmse": [
+        0.09256280774306518,
+        0.12230939243121429,
+        0.1814220566838006,
+        9.033294511437983,
+        14.902781692381142,
+        13.964661153932754
+      ]
+    },
+    "tc_band": {
+      "n": 279,
+      "r2": -0.5686971920187252,
+      "nrmse": 1.356361288830492,
+      "corr": 0.13025078584920483,
+      "corr_axes": 6,
+      "axis_rmse": [
+        0.14509666724325657,
+        0.11493623769104655,
+        0.16620478572806435,
+        9.175839633509687,
+        16.940235721980514,
+        17.502603095929185
+      ]
+    },
+    "tc_first": {
+      "n": 279,
+      "r2": 0.08817236679566953,
+      "nrmse": 1.0340991984181922,
+      "corr": 0.35823224240822443,
+      "corr_axes": 6,
+      "axis_rmse": [
+        0.08039228727113648,
+        0.08883994550361722,
+        0.11411398872729829,
+        8.787079144638653,
+        14.745935378006504,
+        13.219849309134347
+      ]
+    },
+    "tc_last": {
+      "n": 279,
+      "r2": -0.42032883209157856,
+      "nrmse": 1.2906256091324289,
+      "corr": 0.20184035134226677,
+      "corr_axes": 6,
+      "axis_rmse": [
+        0.08586261984119296,
+        0.1353418388978236,
+        0.1952939960758386,
+        9.31310292486096,
+        15.29138372639704,
+        13.875255831526264
+      ]
+    },
+    "tc_shuffle": {
+      "n": 279,
+      "r2": -0.289689680004906,
+      "nrmse": 1.2298395041427548,
+      "corr": 0.041963643210798346,
+      "corr_axes": 6,
+      "axis_rmse": [
+        0.10140791524759217,
+        0.10802176597067831,
+        0.19104131677922678,
+        8.738733954997645,
+        15.109071258168344,
+        14.019167838179335
+      ]
+    }
+  }
+}
