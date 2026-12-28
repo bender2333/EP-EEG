@@ -1,0 +1,46 @@
+{
+  "source": "13a96de13484b826ce3fc41e8534cb65fb44895766b5366a50d1add9d4f84d4f",
+  "author": "701a361640708ef1cc07cf22660d47edc6d9bf3c",
+  "config": {
+    "F1": 32,
+    "temp_kernel_lengths": [
+      20,
+      32,
+      64
+    ],
+    "d_group": 16,
+    "D": 2,
+    "pool_length_1": 8,
+    "pool_length_2": 7,
+    "dropout_conv": 0.4,
+    "use_group_attn": true,
+    "q_heads": 4,
+    "kv_heads": 2,
+    "trans_depth": 5,
+    "trans_dropout": 0.4,
+    "tcn_depth": 2,
+    "kernel_length_tcn": 4,
+    "dropout_tcn": 0.3
+  },
+  "files": {
+    "split.json": "7e42fac31e7fb53ef02f1642caf35205692772313cdd98b3d66186afda9a3b5a",
+    "manifest.json": "c28adbf5265e857c6cb7c21be41f246b68748f560437561265e1a5676c6b26f5",
+    "train.npz": "9ac47f1499aa22ea26ddcf05e5b47b1b113fbb1df191f74904cdfa3b748c1dd4",
+    "val.npz": "3870638e37607734ef5acce39b92c77acef91510e1ff9a22b085e16e8f2b8842",
+    "test.npz": "9de83b4c8cf1cbfabbec377aa538ec6b1fa79d0e22b8975f2c23551914ee8d18",
+    "logistic-5.pkl": "787f7a85406847bd44dc5f2fd90fa790f8b8a65876b3081f706c58c9091c3c24",
+    "logistic-2.pkl": "38caf09d04c22d6673076f882b3ca7d8061debb5675820e74324c344da583501",
+    "5-0.pt": "865865c8694ff2388a0284da594af9531a376a19d30547c6ab98b20718083fc0",
+    "5-0.json": "802539ba45802233cd4cf2c85f1fb8373e0683a17de5ecc596efa66c9a4eefc6",
+    "5-1.pt": "865ff943ceb8c7e3dda55522660793ffa524ba5bdf563184704bf9bf42010dda",
+    "5-1.json": "db1563884e71e41f19384db2d57a8731b5d5f2ea69c41db53a3b241875caa9c8",
+    "5-2.pt": "ff0b75f07667c4052d8e07cbed5dd8fb27d857cf00c98b9dde5aca884029613b",
+    "5-2.json": "b29393cafdc7052a69694fdd52ec9d95f9b9c5008d795195441b51b8b97168e4",
+    "2-0.pt": "1c200376e7d135a1a24c3880e1540d806f708ce5e895b1b989e5258bb43d33c1",
+    "2-0.json": "cb7778bdddcf76d07019676305e156c16c77521a8fc3ec7cf8770f020b459f51",
+    "2-1.pt": "7f772d7f34c7cf4d425052430eb86aec83d8df44a162a292cc7de4d253478927",
+    "2-1.json": "8765952dddfa60de3063d70f69f01e36c1c5e40bc10741f72c989ebb439df545",
+    "2-2.pt": "5763c377616d64a0b0dc4df1c0297733d2bb9ccb0cb2ad2b8eeac7579ed9acf9",
+    "2-2.json": "2f6ed56f90d4f4987e7fe7eee756d5cc65491087a53e7aa2f1a5077b4b7e4a20"
+  }
+}
