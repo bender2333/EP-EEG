@@ -1,0 +1,12 @@
+{
+  "verified_eeg_file_sha256_and_eligible_counts": 180,
+  "identical_split": true,
+  "counts": {
+    "train": 936,
+    "val": 314,
+    "test": 256
+  },
+  "prior_commit": "fdb64aa2153a40c38a6c2a1207778a72882fe7d1",
+  "prior_manifest_sha256": "c28adbf5265e857c6cb7c21be41f246b68748f560437561265e1a5676c6b26f5",
+  "note": "All original EEG bytes, subject, action, split and eligible window counts equal prior published manifest. No IMU files downloaded; no new IMU result."
+}
