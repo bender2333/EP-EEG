@@ -150,3 +150,4 @@ def main():
   lock=json.loads((OUT/'LOCK.json').read_text());assert lock['source']==sha(__file__);assert all(sha(OUT/f)==v for f,v in lock['files'].items())
   for k in [5,2]:score(k)
 if __name__=='__main__':main()
+
