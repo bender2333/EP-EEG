@@ -1,0 +1,9 @@
+{
+  "candidates": {
+    "raw": 0.5174603174603174,
+    "bp_1_45": 0.5617724867724868,
+    "bp_car_clip": 0.582010582010582
+  },
+  "selected": "bp_car_clip",
+  "rule": "highest mean of three best validation participant-balanced accuracies, tie first (raw precedence)"
+}
